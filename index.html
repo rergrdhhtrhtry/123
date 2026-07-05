@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>高中合格考复习资料</title>
+<style>
+  :root {
+    --bg: #f8f9fb;
+    --card-bg: #ffffff;
+    --text: #2c3e50;
+    --text-light: #5a6c7d;
+    --primary: #3b6df0;
+    --primary-light: #e8eeff;
+    --border: #e8ecf1;
+    --shadow: 0 2px 12px rgba(0,0,0,0.06);
+    --history: #e74c3c;
+    --physics: #3498db;
+    --chemistry: #27ae60;
+    --biology: #8e44ad;
+    --radius: 12px;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, "Microsoft YaHei", "PingFang SC", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    line-height: 1.6;
+  }
+  .hero {
+    background: linear-gradient(135deg, #1a2a6c, #3b6df0, #5d9cec);
+    color: white;
+    padding: 48px 24px 40px;
+    text-align: center;
+  }
+  .hero h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    letter-spacing: 2px;
+  }
+  .hero p {
+    font-size: 1rem;
+    opacity: 0.85;
+    margin-bottom: 6px;
+  }
+  .hero .date {
+    font-size: 0.85rem;
+    opacity: 0.7;
+    margin-top: 8px;
+  }
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 32px 20px;
+  }
+  .info-bar {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 24px;
+    margin-bottom: 28px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .info-bar .icon { font-size: 1.8rem; }
+  .info-bar .text { flex: 1; min-width: 200px; }
+  .info-bar .text strong { color: var(--primary); }
+  .subjects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+  }
+  .subject-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px 24px;
+    text-decoration: none;
+    color: var(--text);
+    box-shadow: var(--shadow);
+    transition: transform 0.2s, box-shadow 0.2s;
+    position: relative;
+    overflow: hidden;
+  }
+  .subject-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 24px rgba(0,0,0,0.1);
+  }
+  .subject-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 4px;
+  }
+  .subject-card.history::before { background: var(--history); }
+  .subject-card.physics::before { background: var(--physics); }
+  .subject-card.chemistry::before { background: var(--chemistry); }
+  .subject-card.biology::before { background: var(--biology); }
+  .subject-card .subject-icon {
+    font-size: 2.4rem;
+    margin-bottom: 12px;
+  }
+  .subject-card h2 {
+    font-size: 1.25rem;
+    margin-bottom: 6px;
+  }
+  .subject-card .subtitle {
+    font-size: 0.85rem;
+    color: var(--text-light);
+    margin-bottom: 12px;
+  }
+  .subject-card .badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+  .badge.history { background: #fde8e8; color: var(--history); }
+  .badge.physics { background: #e3f0fd; color: var(--physics); }
+  .badge.chemistry { background: #e6f7ee; color: var(--chemistry); }
+  .badge.biology { background: #f3e8f8; color: var(--biology); }
+  .tips {
+    margin-top: 32px;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+  }
+  .tips h3 {
+    font-size: 1.1rem;
+    margin-bottom: 16px;
+    color: var(--primary);
+  }
+  .tips ul {
+    list-style: none;
+    padding: 0;
+  }
+  .tips li {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.92rem;
+  }
+  .tips li:last-child { border-bottom: none; }
+  .tips li::before {
+    content: '✓ ';
+    color: var(--chemistry);
+    font-weight: bold;
+  }
+  footer {
+    text-align: center;
+    padding: 24px;
+    color: var(--text-light);
+    font-size: 0.82rem;
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>📚 高中合格考复习资料</h1>
+  <p>人教版 · 历史 / 物理 / 化学 / 生物</p>
+  <p class="date">考试日期：2026年7月9日（周四）</p>
+</div>
+
+<div class="container">
+  <div class="info-bar">
+    <span class="icon">💡</span>
+    <span class="text">
+      <strong>合格考核心策略：</strong>抓基础概念、记核心公式、背关键反应、分清易混点。合格考以<strong>必修教材</strong>为主，难度远低于高考，重在全面覆盖而非深度挖掘。
+    </span>
+  </div>
+
+  <div class="subjects">
+    <a href="history.html" class="subject-card history">
+      <div class="subject-icon">🏛️</div>
+      <h2>历史</h2>
+      <p class="subtitle">中外历史纲要（上+下）</p>
+      <span class="badge history">中国史 + 世界史</span>
+    </a>
+
+    <a href="physics.html" class="subject-card physics">
+      <div class="subject-icon">⚛️</div>
+      <h2>物理</h2>
+      <p class="subtitle">必修一 · 必修二 · 必修三</p>
+      <span class="badge physics">力学 + 电磁学</span>
+    </a>
+
+    <a href="chemistry.html" class="subject-card chemistry">
+      <div class="subject-icon">🧪</div>
+      <h2>化学</h2>
+      <p class="subtitle">必修一 · 必修二</p>
+      <span class="badge chemistry">无机 + 有机</span>
+    </a>
+
+    <a href="biology.html" class="subject-card biology">
+      <div class="subject-icon">🧬</div>
+      <h2>生物</h2>
+      <p class="subtitle">必修一 · 必修二</p>
+      <span class="badge biology">分子细胞 + 遗传进化</span>
+    </a>
+  </div>
+
+  <div class="tips">
+    <h3>📋 复习建议（考前4天冲刺）</h3>
+    <ul>
+      <li><strong>Day 1（周日·今天）：</strong>通读四科目录结构，标记自己不熟的章节，优先攻克薄弱科目</li>
+      <li><strong>Day 2（周一）：</strong>集中复习历史（时间线+制度演变）+ 物理（公式+实验）</li>
+      <li><strong>Day 3（周二）：</strong>集中复习化学（方程式+元素化合物）+ 生物（遗传+代谢）</li>
+      <li><strong>Day 4（周三·考前）：</strong>四科快速过一遍易错点 + 错题回顾，不钻难题</li>
+      <li><strong>考场策略：</strong>合格考选择题占大头，确保基础题不丢分；主观题写满即有分，不要留空</li>
+      <li><strong>作息提醒：</strong>考前不熬夜，保证充足睡眠，考试当天早餐吃好</li>
+    </ul>
+  </div>
+</div>
+
+<footer>
+  WorkBuddy 生成 · 仅供学习参考 · 请以教材为准
+</footer>
+
+</body>
+</html>

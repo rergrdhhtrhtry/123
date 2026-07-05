@@ -1,0 +1,9053 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>高中生物合格考复习宝典 — 人教版必修一+必修二</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",sans-serif;background:linear-gradient(135deg,#f5f0fa 0%,#ede4f5 30%,#faf5ff 60%,#f5f0fa 100%);background-attachment:fixed;color:#2c2c2c;line-height:2;min-height:100vh;padding-top:56px}
+.navbar{position:fixed;top:0;left:0;right:0;z-index:1000;background:linear-gradient(135deg,#8e44ad,#6c3483);box-shadow:0 2px 16px rgba(142,68,173,0.35);height:56px;display:flex;align-items:center}
+.navbar-inner{max-width:1200px;margin:0 auto;width:100%;display:flex;align-items:center;justify-content:space-between;padding:0 24px}
+.navbar .logo{color:#fff;font-size:1.2rem;font-weight:700;letter-spacing:1px}
+.navbar .nav-links{display:flex;gap:6px;list-style:none;flex-wrap:wrap}
+.navbar .nav-links a{color:rgba(255,255,255,0.88);text-decoration:none;padding:5px 12px;border-radius:18px;font-size:0.82rem;transition:all 0.25s;white-space:nowrap}
+.navbar .nav-links a:hover{background:rgba(255,255,255,0.2);color:#fff}
+.container{max-width:1200px;margin:0 auto;padding:24px 24px 60px}
+.main-title{text-align:center;padding:40px 0 20px}
+.main-title h1{font-size:2.4rem;color:#8e44ad;margin-bottom:10px;text-shadow:0 2px 8px rgba(142,68,173,0.12);letter-spacing:2px}
+.main-title .subtitle{font-size:1.05rem;color:#7f6b8f;line-height:1.8}
+.main-title .quick-tips{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:16px}
+.main-title .quick-tips span{background:#f3eafc;color:#6c3483;padding:4px 14px;border-radius:14px;font-size:0.85rem;font-weight:600}
+.section-title{color:#8e44ad;border-bottom:3px solid #8e44ad;padding-bottom:8px;margin:36px 0 20px;font-size:1.5rem}
+details.chapter{background:#fff;border-radius:16px;margin-bottom:20px;box-shadow:0 2px 12px rgba(142,68,173,0.08);border:1px solid rgba(142,68,173,0.12);overflow:hidden;transition:all 0.3s}
+details.chapter:hover{box-shadow:0 4px 20px rgba(142,68,173,0.14)}
+details.chapter[open]{box-shadow:0 4px 24px rgba(142,68,173,0.16)}
+details.chapter>summary{cursor:pointer;padding:18px 28px;font-size:1.15rem;font-weight:700;color:#8e44ad;background:linear-gradient(135deg,#faf5ff,#f3eafc);border-bottom:1px solid rgba(142,68,173,0.1);user-select:none;position:relative;list-style:none}
+details.chapter>summary::-webkit-details-marker{display:none}
+details.chapter>summary::before{content:">";display:inline-block;margin-right:10px;font-size:0.75rem;transition:transform 0.3s;color:#8e44ad}
+details.chapter[open]>summary::before{transform:rotate(90deg)}
+details.chapter>summary::after{content:"点击展开/折叠";position:absolute;right:28px;font-size:0.75rem;color:#b39bc8;font-weight:400}
+details.chapter[open]>summary::after{content:"点击折叠"}
+.chapter-content{padding:24px 28px}
+details.section{background:#fbf9fe;border-radius:10px;margin:14px 0;border:1px solid rgba(142,68,173,0.08);overflow:hidden}
+details.section>summary{cursor:pointer;padding:12px 20px;font-size:1rem;font-weight:600;color:#6c3483;background:#f8f2fc;list-style:none}
+details.section>summary::-webkit-details-marker{display:none}
+details.section>summary::before{content:">";display:inline-block;margin-right:8px;font-size:0.7rem;transition:transform 0.3s;color:#8e44ad}
+details.section[open]>summary::before{transform:rotate(90deg)}
+.section-content{padding:16px 20px;line-height:1.9}
+.concept-card{background:linear-gradient(135deg,#faf5ff,#f3eafc);border:1.5px solid rgba(142,68,173,0.2);border-radius:12px;padding:18px 22px;margin:14px 0;position:relative}
+.concept-card::before{content:"核心概念";display:block;font-size:0.8rem;font-weight:700;color:#8e44ad;margin-bottom:8px;letter-spacing:1px}
+.concept-card .card-title{font-weight:700;color:#6c3483;font-size:1.08rem;margin-bottom:8px}
+.concept-card ul,.concept-card ol{margin:8px 0 0 20px}
+.concept-card li{margin:5px 0}
+.concept-card p{margin:8px 0}
+.experiment-box{background:linear-gradient(135deg,#e8f5e9,#c8e6c9);border:2px solid #4caf50;border-radius:12px;padding:18px 22px;margin:14px 0;position:relative}
+.experiment-box::before{content:"实验操作要点";display:block;font-size:0.85rem;font-weight:700;color:#2e7d32;margin-bottom:8px}
+.experiment-box .exp-title{font-weight:700;color:#1b5e20;font-size:1rem;margin-bottom:6px}
+.experiment-box ul,.experiment-box ol{margin:6px 0 0 20px}
+.experiment-box li{margin:4px 0}
+.warning-box{background:linear-gradient(135deg,#fff3e0,#ffe0b2);border:2px solid #ff9800;border-radius:12px;padding:14px 18px;margin:12px 0;position:relative}
+.warning-box::before{content:"易错提醒";display:block;font-size:0.85rem;font-weight:700;color:#e65100;margin-bottom:6px}
+.step-list{counter-reset:step;list-style:none;padding:0;margin:12px 0}
+.step-list li{counter-increment:step;padding:10px 14px 10px 50px;margin:8px 0;position:relative;background:#faf5ff;border-radius:8px;border-left:3px solid #8e44ad}
+.step-list li::before{content:counter(step);position:absolute;left:10px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#8e44ad,#6c3483);color:#fff;font-size:0.8rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+table.summary-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:0.9rem}
+table.summary-table th{background:linear-gradient(135deg,#8e44ad,#7d3c98);color:#fff;padding:12px 14px;text-align:left;font-weight:600}
+table.summary-table td{padding:10px 14px;border-bottom:1px solid #e8ddf2;vertical-align:top}
+table.summary-table tr:nth-child(even){background:#fbf9fe}
+table.summary-table tr:hover{background:#f3eafc}
+.compare-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:0.88rem}
+.compare-table th{background:#6c3483;color:#fff;padding:10px 12px}
+.compare-table td{padding:9px 12px;border:1px solid #e0d0f0;vertical-align:top}
+.compare-table tr:nth-child(even){background:#faf5ff}
+.highlight{color:#8e44ad;font-weight:700}
+.key-point{display:inline-block;background:#f3eafc;color:#6c3483;padding:2px 8px;border-radius:4px;font-weight:600;margin:0 2px}
+.formula{display:block;text-align:center;font-size:1.1rem;font-weight:700;color:#6c3483;padding:12px;margin:12px 0;background:#faf5ff;border-radius:8px;border:1px dashed #8e44ad}
+.mnemonic{background:linear-gradient(135deg,#e3f2fd,#bbdefb);border:1.5px solid #42a5f5;border-radius:10px;padding:12px 16px;margin:10px 0;color:#1565c0}
+.mnemonic::before{content:"记忆口诀：";font-weight:700;display:block;margin-bottom:4px}
+.sub-heading{color:#6c3483;font-size:1.02rem;font-weight:700;border-left:4px solid #8e44ad;padding-left:10px;margin:16px 0 8px}
+.footer{text-align:center;padding:30px 0 20px;border-top:2px solid rgba(142,68,173,0.15);margin-top:40px}
+.footer a{display:inline-block;padding:12px 28px;background:linear-gradient(135deg,#8e44ad,#6c3483);color:#fff;text-decoration:none;border-radius:25px;font-weight:600;transition:all 0.3s;box-shadow:0 4px 12px rgba(142,68,173,0.3);margin:5px}
+.footer a:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(142,68,173,0.4)}
+.footer .footer-info{margin-top:14px;color:#9b8bab;font-size:0.85rem;line-height:1.8}
+@media(max-width:768px){.container{padding:16px 10px 40px}.main-title h1{font-size:1.5rem}.navbar .nav-links{display:none}details.chapter>summary{font-size:0.95rem;padding:12px 14px}.chapter-content{padding:12px 10px}details.chapter>summary::after{display:none}details.section>summary{font-size:0.9rem;padding:10px 14px}.section-content{padding:12px 10px}}
+</style>
+</head>
+<body>
+<!-- ==================== NAVBAR ==================== -->
+<nav class="navbar" id="top">
+  <div class="navbar-inner">
+    <span class="logo">高中生物合格考复习</span>
+    <ul class="nav-links">
+      <li><a href="#bx1">必修一</a></li>
+
+
+
+
+      <li><a href="#bx2">必修二</a></li>
+
+
+
+
+      <li><a href="#experiments">实验</a></li>
+
+
+
+
+      <li><a href="#compare">对比</a></li>
+
+
+
+
+      <li><a href="#warnings">易错</a></li>
+
+
+
+
+      <li><a href="#footer">底部</a></li>
+
+
+
+
+    </ul>
+
+
+  </div>
+
+</nav>
+<div class="container">
+<div class="main-title">
+  <h1>高中生物合格考复习宝典</h1>
+  <p class="subtitle">人教版 · 必修一（分子与细胞）+ 必修二（遗传与进化）</p>
+
+
+
+
+  <p class="subtitle">聚焦基础概念 · 核心过程 · 典型实验 · 易错辨析</p>
+
+
+
+
+  <div class="quick-tips">
+    <span>必修一6章</span><span>必修二6章</span><span>13个实验</span><span>18+易错点</span><span>12组对比</span>
+  </div>
+
+
+</div>
+
+
+
+<!-- ================================================================ -->
+<h2 class="section-title" id="bx1">必修一：分子与细胞</h2>
+<p style="color:#7f6b8f;font-size:0.95rem;margin-bottom:16px">必修一围绕"细胞"展开，核心线索：<span class="highlight">化学组成→结构→功能→代谢→生命历程</span>。共6章，从分子层面认识生命。</p>
+
+
+
+
+
+<!-- ============================================================ -->
+
+
+<!-- ================================================================ -->
+<!-- ================================================================ -->
+<details class="chapter" open>
+
+<!-- ================================================================ -->
+<!--                   重要章节，请重点复习                             -->
+<!-- ================================================================ -->
+<summary>第1章 走近细胞</summary>
+
+
+
+<div class="chapter-content">
+<p style="color:#7f6b8f;font-size:0.9rem;margin-bottom:16px">本章是入门课，建立对<span class="highlight">细胞</span>的认识：细胞学说、生命系统层次、病毒、原核vs真核、显微镜。</p>
+
+
+
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>1.1 细胞学说及其建立过程</summary>
+
+
+
+<div class="section-content">
+<p class="sub-heading">建立历程</p>
+
+
+
+
+
+
+<ul>
+  <li><strong>1665年</strong>，英国<span class="highlight">罗伯特·虎克</span>用显微镜观察软木薄片，首次发现细胞（死细胞的细胞壁），命名"cell"</li>
+
+
+
+
+  <li><strong>17世纪末</strong>，荷兰<span class="highlight">列文虎克</span>观察到活细胞（细菌、精子等）</li>
+
+
+
+
+  <li><strong>19世纪30年代</strong>，德国<span class="highlight">施莱登</span>提出：所有植物体由细胞构成</li>
+
+
+
+
+  <li>德国动物学家<span class="highlight">施旺</span>提出：动物体也由细胞构成，共同建立<span class="highlight">细胞学说</span></li>
+
+
+
+
+  <li><strong>1858年</strong>，德国<span class="highlight">魏尔肖</span>补充：细胞通过分裂产生新细胞</li>
+
+
+
+
+</ul>
+
+
+
+
+<!-- ........................................................... -->
+
+<!-- ........................................................... -->
+
+<!-- ........................................................... -->
+
+<!-- ........................................................... -->
+
+<!-- ........................................................... -->
+
+<!-- ........................................................... -->
+
+<!-- ........................................................... -->
+
+<!-- ........................................................... -->
+
+<!-- ........................................................... -->
+
+<!-- ........................................................... -->
+
+<!-- ........................................................... -->
+
+<!-- ........................................................... -->
+
+<!-- ........................................................... -->
+
+<!-- ........................................................... -->
+
+<!-- ........................................................... -->
+
+<!-- ........................................................... -->
+
+<!-- ........................................................... -->
+
+<!-- ........................................................... -->
+
+<!-- ........................................................... -->
+
+<!-- ........................................................... -->
+<div class="concept-card">
+
+<div class="card-title">细胞学说三条核心内容</div>
+
+
+
+<ul>
+  <li>一切动植物都由<span class="highlight">细胞</span>发育而来，并由细胞和细胞产物构成</li>
+
+
+
+
+  <li>细胞是一个<span class="highlight">相对独立</span>的单位，有自己的生命，又对整体生命起作用</li>
+
+
+
+
+  <li>新细胞是由老细胞<span class="highlight">分裂</span>产生的（魏尔肖的重要补充）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">细胞学说的意义</div>
+
+
+
+<ul>
+  <li>揭示了动植物<span class="highlight">统一性</span>，阐明生物界统一性</li>
+
+
+
+
+  <li>为达尔文<span class="highlight">进化论</span>奠定基础</li>
+
+
+
+
+  <li>标志生物学进入<span class="highlight">细胞水平</span></li>
+
+
+
+
+  <li>19世纪自然科学三大发现之一</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>1.2 生命系统的结构层次</summary>
+
+
+
+<div class="section-content">
+
+<p>从微观到宏观共九个层次，由小到大依次为：</p>
+
+
+
+
+
+<ol class='step-list'>
+  <li><strong>细胞</strong> — 最基本的生命系统。单细胞生物的一个细胞就是一个个体</li>
+
+
+
+
+  <li><strong>组织</strong> — 形态相似、结构和功能相同的细胞联合（上皮组织、分生组织等）</li>
+
+
+
+
+  <li><strong>器官</strong> — 不同组织按一定次序结合，完成特定功能（心脏、叶等）</li>
+
+
+
+
+  <li><strong>系统</strong> — 多个器官组合共同完成一种或几种生理功能（<span class="highlight">植物无此层次</span>）</li>
+
+
+
+
+  <li><strong>个体</strong> — 由器官或系统协调配合完成生命活动的单个生物</li>
+
+
+
+
+  <li><strong>种群</strong> — <span class="highlight">同种</span>生物所有个体（如一个池塘所有的鲫鱼）</li>
+
+
+
+
+  <li><strong>群落</strong> — 区域内<span class="highlight">所有种群</span>总和（所有生物）</li>
+
+
+
+
+  <li><strong>生态系统</strong> — 群落+<span class="highlight">无机环境</span></li>
+
+
+
+
+  <li><strong>生物圈</strong> — 最大的生态系统</li>
+
+
+
+
+</ol>
+
+
+
+<div class="warning-box">
+
+<p><strong>辨析：</strong>种群强调"同种"；群落强调"所有生物"；生态系统=群落+无机环境。植物无"系统"层次，单细胞生物无组织、器官、系统层次。</p>
+
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>1.3 病毒——无细胞结构的生物</summary>
+
+
+
+<div class="section-content">
+<div class="concept-card">
+
+<div class="card-title">病毒基本特征</div>
+
+
+
+<ul>
+  <li><strong>结构：</strong><span class="highlight">无细胞结构</span>，由核酸（DNA或RNA，仅含一种）+蛋白质外壳构成，部分有包膜</li>
+
+
+
+
+  <li><strong>生活方式：</strong>专性<span class="highlight">寄生</span>，必须寄生在活细胞中才能表现生命活动</li>
+
+
+
+
+  <li><strong>增殖方式：</strong>在宿主细胞内以<span class="highlight">复制</span>方式增殖（不是分裂！），过程：吸附→注入核酸→复制→组装→释放</li>
+
+
+
+
+  <li><strong>分类：</strong>动物病毒、植物病毒、细菌病毒（噬菌体）；DNA病毒、RNA病毒</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="warning-box">
+
+<p><strong>病毒不是原核生物也不是真核生物！</strong>无细胞结构，不属于细胞生物。没有核糖体等任何细胞器，不能独立进行新陈代谢。</p>
+
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>1.4 原核细胞与真核细胞</summary>
+
+
+
+<div class="section-content">
+<p class="sub-heading">系统比较</p>
+
+
+
+
+
+<table class='compare-table'>
+  
+
+<tr>
+    <th>项目</th>
+
+    <th>原核细胞</th>
+
+    <th>真核细胞</th>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>大小</strong></td>
+
+    <td>较小（1~10m）</td>
+
+    <td>较大（10~100m）</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>细胞核</strong></td>
+
+    <td>无核膜（<span class="highlight">拟核</span>）</td>
+
+    <td>有核膜，成形的细胞核</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>染色体</strong></td>
+
+    <td>无（DNA裸露，环状）</td>
+
+    <td>有（DNA+蛋白质）</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>细胞器</strong></td>
+
+    <td>仅有<span class="highlight">核糖体</span></td>
+
+    <td>有多种膜性细胞器</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>细胞壁</strong></td>
+
+    <td>主要成分为<span class="highlight">肽聚糖</span></td>
+
+    <td>植物：纤维素+果胶；真菌：几丁质；动物：无</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>代表</strong></td>
+
+    <td>细菌、蓝藻、放线菌</td>
+
+    <td>动物、植物、真菌</td>
+
+  </tr>
+
+
+</table>
+
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">蓝藻（蓝细菌）——重点</div>
+
+
+
+<ul>
+  <li>属于<span class="highlight">原核生物</span>（不是植物！不是真核藻类！）</li>
+
+
+
+
+  <li>无叶绿体但有<span class="highlight">藻蓝素和叶绿素</span>，能进行光合作用（自养型）</li>
+
+
+
+
+  <li>常见种类：<span class="key-point">念珠藻、颤藻、发菜、色球藻</span></li>
+
+
+
+
+  <li>与真核藻类（衣藻、水绵等）的区别：有无细胞核</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">原核和真核的共同点</div>
+
+
+
+<ul>
+  <li>都有<span class="highlight">细胞膜</span></li>
+
+
+
+
+  <li>都有<span class="highlight">细胞质</span></li>
+
+
+
+
+  <li>都有<span class="highlight">核糖体</span>（唯一共有的细胞器）</li>
+
+
+
+
+  <li><span class="highlight">遗传物质都是DNA</span></li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>1.5 高倍显微镜使用</summary>
+
+
+
+<div class="section-content">
+<div class="experiment-box">
+<div class="exp-title">使用步骤</div>
+
+
+
+<ul>
+  <li><strong>取镜安放：</strong>一手握镜臂，一手托镜座，显微镜放实验台偏左处</li>
+
+
+
+
+  <li><strong>对光：</strong>低倍物镜对准通光孔→调光圈和反光镜→看到白亮圆形视野</li>
+
+
+
+
+  <li><strong>低倍观察：</strong>放装片→粗准焦下降镜筒（侧面看）→目镜观察，粗准焦上调→细准焦调清晰</li>
+
+
+
+
+  <li><strong>高倍观察：</strong>目标移中央→换高倍物镜→调光圈→<span class="highlight">只用细准焦螺旋</span>调清晰</li>
+
+
+
+
+  <li><strong>整理：</strong>取下装片，擦净镜头和载物台，放回镜箱</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="warning-box">
+
+<p><strong>关键：</strong>①必须先用<span class="highlight">低倍镜</span>再换高倍镜 ②换高倍镜后<span class="highlight">只能用细准焦螺旋</span> ③放大倍数=目镜×物镜（放大的是长度）④看到的像是<span class="highlight">倒立放大的虚像</span></p>
+
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ============================================================ -->
+
+
+<!-- ================================================================ -->
+<!-- ================================================================ -->
+<details class="chapter">
+
+<!-- ================================================================ -->
+<!--                   重要章节，请重点复习                             -->
+<!-- ================================================================ -->
+<summary>第2章 组成细胞的分子</summary>
+
+
+
+<div class="chapter-content">
+<p style="color:#7f6b8f;font-size:0.9rem;margin-bottom:16px">本章研究细胞的<span class="highlight">化学组成</span>：元素→化合物→四大有机物（糖类、脂质、蛋白质、核酸）+无机物。鉴定实验是重点。</p>
+
+
+
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>2.1 细胞中的元素和化合物</summary>
+
+
+
+<div class="section-content">
+<div class="concept-card">
+
+<div class="card-title">元素的分类</div>
+
+
+
+<ul>
+  <li><strong>大量元素：</strong><span class="key-point">C、H、O、N、P、S、K、Ca、Mg</span>（C、H、O、N为基本元素）</li>
+
+
+
+
+  <li><strong>微量元素：</strong><span class="key-point">Fe、Mn、Zn、Cu、B、Mo</span></li>
+
+
+
+
+  <li><strong>最基本元素：</strong><span class="highlight">C</span>（碳原子可形成长链或环，构成有机物基本骨架）</li>
+
+
+
+
+  <li><strong>鲜重最多化合物：</strong>水；<strong>干重最多：</strong>蛋白质</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<p class="sub-heading">化合物鉴定实验</p>
+
+
+
+
+
+<table class='summary-table'>
+  
+
+<tr>
+    <th>物质</th>
+
+    <th>试剂</th>
+
+    <th>使用方法</th>
+
+    <th>条件</th>
+
+    <th>颜色变化</th>
+
+    <th>注意</th>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>还原糖</strong></td>
+
+    <td>斐林试剂<br>（甲液NaOH+乙液CuSO₄）</td>
+
+    <td><span class="highlight">等量混合</span>现配现用</td>
+
+    <td><span class="highlight">水浴加热</span>50~65约2min</td>
+
+    <td><span style="color:#c0392b;font-weight:bold">砖红色沉淀</span></td>
+
+    <td>不能用甘蔗等（蔗糖非还原糖）</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>脂肪</strong></td>
+
+    <td>苏丹（苏丹）染液</td>
+
+    <td>直接染色</td>
+
+    <td>显微镜观察</td>
+
+    <td>橘黄色（红色）</td>
+
+    <td>50%酒精洗浮色</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>蛋白质</strong></td>
+
+    <td>双缩脲试剂<br>（A液NaOH+B液CuSO₄）</td>
+
+    <td><span class="highlight">先A后B</span></td>
+
+    <td><span class="highlight">不需加热</span></td>
+
+    <td><span style="color:#8e44ad;font-weight:bold">紫色</span></td>
+
+    <td>肽键与Cu络合；变性蛋白质仍呈紫色</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>淀粉</strong></td>
+
+    <td>碘液</td>
+
+    <td>直接滴加</td>
+
+    <td>不需加热</td>
+
+    <td><span style="color:#2980b9;font-weight:bold">蓝色</span></td>
+
+    <td>用碘液不是碘酒</td>
+
+  </tr>
+
+
+</table>
+
+<div class="warning-box">
+
+<p><strong>斐林 vs 双缩脲：</strong>斐林要等量混合后使用+水浴加热；双缩脲要先加A再加B+不需加热。两者CuSO₄浓度不同，本质反应不同。</p>
+
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>2.2 无机物——水和无机盐</summary>
+
+
+
+<div class="section-content">
+<p class="sub-heading">自由水与结合水</p>
+
+
+
+
+
+<table class='compare-table'>
+  
+
+<tr>
+    <th>项目</th>
+
+    <th>自由水</th>
+
+    <th>结合水</th>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>特点</strong></td>
+
+    <td>可自由流动、易蒸发</td>
+
+    <td>与其他物质结合、不能流动</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>含量</strong></td>
+
+    <td>约95.5%</td>
+
+    <td>约4.5%</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>功能</strong></td>
+
+    <td>溶剂、参与反应、运输、液体环境</td>
+
+    <td>细胞结构成分</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>转化</strong></td>
+
+    <td>温度升高：结合水→自由水（代谢）；温度降低：自由水→结合水（抗逆）</td>
+
+    <td></td>
+
+  </tr>
+
+
+</table>
+
+<div class="warning-box">
+
+<p><strong>自由水/结合水比值：</strong>比值越高代谢越旺盛（萌发种子）；比值越低抗逆性越强（越冬植物）。晒干失自由水（不死），烘干失结合水（死亡）。</p>
+
+
+
+
+
+</div>
+
+<p class="sub-heading">无机盐功能</p>
+
+
+
+
+
+<table class='summary-table'>
+  
+
+<tr>
+    <th>离子</th>
+
+    <th>参与构成</th>
+
+    <th>缺乏症状</th>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>Mg²⁺</strong></td>
+
+    <td>叶绿素成分</td>
+
+    <td>叶片发黄</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>Fe²⁺</strong></td>
+
+    <td>血红蛋白成分</td>
+
+    <td>缺铁性贫血</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>Ca²⁺</strong></td>
+
+    <td>骨骼牙齿；凝血</td>
+
+    <td>佝偻病/骨质疏松</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>I⁻（碘）</strong></td>
+
+    <td>甲状腺激素成分</td>
+
+    <td>大脖子病；呆小症</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>P</strong></td>
+
+    <td>ATP、核酸、磷脂成分</td>
+
+    <td>—</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>Na⁺K⁺</strong></td>
+
+    <td>维持渗透压、神经兴奋</td>
+
+    <td>神经传导异常</td>
+
+  </tr>
+
+
+</table>
+
+<div class="mnemonic">
+Mg→镁→叶绿素(黄)；Fe→铁→血红蛋白(贫血)；I→碘→甲状腺(大脖子)；Ca→钙→骨骼(佝偻)
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>2.3 糖类和脂质</summary>
+
+
+
+<div class="section-content">
+<p class="sub-heading">糖类分类</p>
+
+
+
+
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">单糖</div>
+
+
+
+<ul>
+  <li><strong>六碳糖(C₆H₁₂O₆)：</strong><span class="key-point">葡萄糖</span>（重要能源）、<span class="key-point">果糖</span>（最甜）、<span class="key-point">半乳糖</span>（乳中），互为同分异构体</li>
+
+
+
+
+  <li><strong>五碳糖(C₅H₁₀O₅)：</strong><span class="key-point">核糖</span>（RNA成分）、<span class="key-point">脱氧核糖</span>C₅H₁₀O₄（DNA成分，少一个O）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">二糖(C₁₂H₂₂O₁₁)</div>
+
+
+
+<ul>
+  <li><strong>蔗糖</strong>=葡萄糖+果糖（甘蔗、甜菜；<span class="highlight">非还原糖</span>）</li>
+
+
+
+
+  <li><strong>麦芽糖</strong>=葡萄糖+葡萄糖（发芽麦粒；还原糖）</li>
+
+
+
+
+  <li><strong>乳糖</strong>=葡萄糖+半乳糖（乳汁；还原糖）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">多糖((C₆H₁₀O₅)n)</div>
+
+
+
+<ul>
+  <li><strong>淀粉：</strong>植物储能，遇碘蓝，人体可消化</li>
+
+
+
+
+  <li><strong>纤维素：</strong>植物细胞壁成分，<span class="highlight">人体不能消化</span>（缺纤维素酶），促进肠道蠕动</li>
+
+
+
+
+  <li><strong>糖原：</strong>动物储能，肝糖原（维持血糖）、肌糖原（供肌肉能量）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<p class="sub-heading">脂质分类</p>
+
+
+
+
+
+<table class='summary-table'>
+  
+
+<tr>
+    <th>种类</th>
+
+    <th>组成</th>
+
+    <th>功能</th>
+
+    <th>分布</th>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>脂肪</strong></td>
+
+    <td>C、H、O（H多O少）</td>
+
+    <td>储能（1g~39kJ）、保温、缓冲</td>
+
+    <td>皮下、肠系膜</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>磷脂</strong></td>
+
+    <td>C、H、O、N、P</td>
+
+    <td>构成<span class="highlight">生物膜</span></td>
+
+    <td>所有细胞膜</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>固醇</strong></td>
+
+    <td>C、H、O</td>
+
+    <td>胆固醇（膜成分+脂质运输）；性激素（生殖）；维生素D（促Ca/P吸收）</td>
+
+    <td>动物体内</td>
+
+  </tr>
+
+
+</table>
+
+<div class="warning-box">
+
+<p><strong>糖类vs脂质：</strong>糖类是主要能源物质，脂肪是主要储能物质。同质量脂肪氧化放能更多（H含量高），耗氧量也更多。</p>
+
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>2.4 蛋白质——生命活动的主要承担者</summary>
+
+
+
+<div class="section-content">
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">氨基酸结构</div>
+
+
+
+<ul>
+  <li>组成蛋白质的氨基酸约<span class="highlight">20种</span></li>
+
+
+
+
+  <li>结构通式：<span class="highlight">NH₂–CHR–COOH</span>（至少一个氨基和一个羧基连在同一碳原子）</li>
+
+
+
+
+  <li>不同氨基酸的<span class="highlight">R基</span>不同</li>
+
+
+
+
+  <li><strong>必需氨基酸（8种）：</strong>人体不能合成（赖、色、苯丙、蛋、苏、亮、异亮、缬）</li>
+
+
+
+
+  <li><strong>非必需氨基酸（12种）：</strong>人体可以合成</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">脱水缩合与计算</div>
+
+
+
+<ul>
+  <li>一个氨基酸的<span class="highlight">-COOH</span>+另一个的<span class="highlight">-NH₂</span>→脱1H₂O→形成<span class="highlight">肽键（-CO-NH-）</span></li>
+
+
+
+
+  <li>n个氨基酸→n肽，含n-1个肽键，脱n-1分子水</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+
+<div class="formula">
+氨基酸数 - 肽链数 = 肽键数 = 脱去水分子数
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">蛋白质结构多样性原因</div>
+
+
+
+<ul>
+  <li>氨基酸<span class="highlight">种类</span>不同</li>
+
+
+
+
+  <li>氨基酸<span class="highlight">数目</span>不同</li>
+
+
+
+
+  <li>氨基酸<span class="highlight">排列顺序</span>不同</li>
+
+
+
+
+  <li>肽链<span class="highlight">盘曲折叠方式</span>及空间结构不同</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">蛋白质功能</div>
+
+
+
+<ul>
+  <li><strong>结构蛋白：</strong>构成细胞和生物体</li>
+
+
+
+
+  <li><strong>催化：</strong>绝大多数酶是蛋白质</li>
+
+
+
+
+  <li><strong>运输：</strong>血红蛋白运O₂、载体蛋白运物质</li>
+
+
+
+
+  <li><strong>调节：</strong>部分激素是蛋白质（胰岛素、生长激素）</li>
+
+
+
+
+  <li><strong>免疫：</strong>抗体（免疫球蛋白）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="warning-box">
+
+<p><strong>变性≠肽键断裂！</strong>高温、强酸强碱、重金属使蛋白质<span class="highlight">空间结构破坏</span>（肽键不裂），变性后仍与双缩脲试剂呈紫色。变性一般不可逆。盐析（加高浓度中性盐）不同：空间结构不变，可逆。</p>
+
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>2.5 核酸——遗传信息的携带者</summary>
+
+
+
+<div class="section-content">
+
+<table class='compare-table'>
+  
+
+<tr>
+    <th>项目</th>
+
+    <th>DNA（脱氧核糖核酸）</th>
+
+    <th>RNA（核糖核酸）</th>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>五碳糖</strong></td>
+
+    <td><span class="highlight">脱氧核糖</span></td>
+
+    <td><span class="highlight">核糖</span></td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>碱基</strong></td>
+
+    <td>A、T、C、G</td>
+
+    <td>A、U、C、G</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>基本单位</strong></td>
+
+    <td>脱氧核糖核苷酸（4种）</td>
+
+    <td>核糖核苷酸（4种）</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>结构</strong></td>
+
+    <td><span class="highlight">双螺旋</span>（沃森和克里克）</td>
+
+    <td>通常<span class="highlight">单链</span></td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>分布</strong></td>
+
+    <td>主要在细胞核（线粒体、叶绿体也有）</td>
+
+    <td>主要在细胞质</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>功能</strong></td>
+
+    <td>储存遗传信息</td>
+
+    <td>mRNA传递信息；tRNA转运氨基酸；rRNA构成核糖体</td>
+
+  </tr>
+
+
+</table>
+
+<div class="concept-card">
+
+<div class="card-title">核苷酸结构</div>
+
+
+
+<ul>
+  <li>每个核苷酸=一分子磷酸+一分子五碳糖+一分子含氮碱基</li>
+
+
+
+
+  <li>核苷酸间通过<span class="highlight">磷酸二酯键</span>连接</li>
+
+
+
+
+  <li>细胞中共<span class="highlight">8种</span>核苷酸：4种脱氧核苷酸+4种核糖核苷酸</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="experiment-box">
+<div class="exp-title">DNA和RNA在细胞中的分布（甲基绿+吡罗红染色）</div>
+
+
+
+<ul>
+  <li>甲基绿→<span style="color:#27ae60;font-weight:700">DNA绿色</span>（主要在细胞核）</li>
+
+
+
+
+  <li>吡罗红→<span style="color:#e74c3c;font-weight:700">RNA红色</span>（主要在细胞质）</li>
+
+
+
+
+  <li>盐酸作用：改变细胞膜通透性；使DNA与蛋白质分离</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ============================================================ -->
+
+
+<!-- ================================================================ -->
+<!-- ================================================================ -->
+<details class="chapter">
+
+<!-- ================================================================ -->
+<!--                   重要章节，请重点复习                             -->
+<!-- ================================================================ -->
+<summary>第3章 细胞的基本结构</summary>
+
+
+
+<div class="chapter-content">
+<p style="color:#7f6b8f;font-size:0.9rem;margin-bottom:16px">本章从<span class="highlight">结构</span>角度认识细胞：细胞膜（边界）→细胞器（分工）→细胞核（控制中心）。核心：流动镶嵌模型、八大细胞器、分泌蛋白合成运输。</p>
+
+
+
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>3.1 细胞膜的结构和功能</summary>
+
+
+
+<div class="section-content">
+<div class="concept-card">
+
+<div class="card-title">细胞膜成分和流动镶嵌模型（桑格和尼克森）</div>
+
+
+
+<ul>
+  <li>脂质约50%：主要为<span class="highlight">磷脂</span>（双分子层为基本骨架）</li>
+
+
+
+
+  <li>蛋白质约40%：镶嵌/贯穿/附着在磷脂双分子层中</li>
+
+
+
+
+  <li>糖类2~10%：形成<span class="highlight">糖蛋白（糖被）</span>，在膜外侧，与细胞识别有关</li>
+
+
+
+
+  <li>结构特点：<span class="highlight">流动性</span>（磷脂分子和多数蛋白质可以运动）</li>
+
+
+
+
+  <li>功能特点：<span class="highlight">选择透过性</span></li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">细胞膜三大功能</div>
+
+
+
+<ul>
+  <li><strong>分隔：</strong>将细胞与外界隔开，维持内环境稳定</li>
+
+
+
+
+  <li><strong>物质运输：</strong>选择透过性控制物质进出</li>
+
+
+
+
+  <li><strong>信息交流：</strong>受体识别信号分子；细胞间接触；胞间连丝（植物）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="experiment-box">
+<div class="exp-title">制备细胞膜</div>
+
+
+
+<ul>
+  <li>材料：哺乳动物<span class="highlight">成熟红细胞</span>（无核和细胞器，易得纯膜）</li>
+
+
+
+
+  <li>方法：放入清水→吸水涨破→离心→获得较纯细胞膜</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>3.2 细胞器之间的分工合作</summary>
+
+
+
+<div class="section-content">
+<p class="sub-heading">细胞器分类（按膜）</p>
+
+
+
+
+
+
+<ul><li><strong>双层膜：</strong>线粒体、叶绿体</li>
+
+
+
+
+<li><strong>单层膜：</strong>内质网、高尔基体、溶酶体、液泡</li>
+
+
+
+
+<li><strong>无膜：</strong>核糖体、中心体</li>
+
+
+
+</ul>
+
+
+
+<div class="concept-card">
+
+<div class="card-title">线粒体——动力工厂</div>
+
+
+
+<ul>
+  <li><strong>结构：</strong>双层膜，内膜内折成<span class="highlight">嵴</span>增大面积，基质含少量DNA和核糖体</li>
+
+
+
+
+  <li><strong>功能：</strong>有氧呼吸<span class="highlight">主要场所</span>（第二、三阶段在此）</li>
+
+
+
+
+  <li><strong>分布：</strong>几乎所有真核细胞，代谢旺盛细胞数量多</li>
+
+
+
+
+  <li><strong>半自主性：</strong>含自身DNA和核糖体，可合成部分蛋白质</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">叶绿体——养料制造工厂</div>
+
+
+
+<ul>
+  <li><strong>结构：</strong>双层膜，内含多个<span class="highlight">基粒</span>（类囊体堆叠），基质含DNA和核糖体</li>
+
+
+
+
+  <li><strong>功能：</strong>光合作用场所（光反应→类囊体薄膜；暗反应→叶绿体基质）</li>
+
+
+
+
+  <li><strong>分布：</strong>绿色植物叶肉细胞和幼茎皮层细胞</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">内质网——交通网</div>
+
+
+
+<ul>
+  <li><strong>结构：</strong>由膜连接成的网状管道系统（单层膜）</li>
+
+
+
+
+  <li><strong>粗面内质网</strong>（附核糖体）：蛋白质<span class="highlight">加工运输</span></li>
+
+
+
+
+  <li><strong>滑面内质网</strong>（无核糖体）：<span class="highlight">脂质合成</span></li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">高尔基体——加工包装车间</div>
+
+
+
+<ul>
+  <li><strong>结构：</strong>扁平膜囊+大小囊泡（单层膜），有极性</li>
+
+
+
+
+  <li><strong>功能：</strong>对蛋白质<span class="highlight">进一步加工、分类、包装</span></li>
+
+
+
+
+  <li>植物中与<span class="highlight">细胞壁</span>形成有关</li>
+
+
+
+
+  <li><span class="highlight">溶酶体</span>由高尔基体断裂形成</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">核糖体——蛋白质装配机器</div>
+
+
+
+<ul>
+  <li><strong>结构：</strong><span class="highlight">无膜</span>，由rRNA+蛋白质构成</li>
+
+
+
+
+  <li><strong>功能：</strong>蛋白质合成场所（翻译）</li>
+
+
+
+
+  <li><strong>类型：</strong>附着核糖体（合成分泌蛋白）；游离核糖体（合成自身蛋白）</li>
+
+
+
+
+  <li><strong>特点：</strong>原核和真核唯一共有的细胞器</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">溶酶体——消化车间</div>
+
+
+
+<ul>
+  <li><strong>结构：</strong>单层膜囊状小体</li>
+
+
+
+
+  <li><strong>功能：</strong>含多种<span class="highlight">酸性水解酶</span>，分解衰老细胞器、吞噬病菌</li>
+
+
+
+
+  <li><strong>来源：</strong>高尔基体断裂形成</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">液泡——水库</div>
+
+
+
+<ul>
+  <li><strong>结构：</strong>单层膜，含<span class="highlight">细胞液</span>（糖类、无机盐、色素等）</li>
+
+
+
+
+  <li><strong>功能：</strong>调节细胞环境，使细胞坚挺</li>
+
+
+
+
+  <li><span class="highlight">中央大液泡</span>是成熟植物细胞特征</li>
+
+
+
+
+  <li>花青素在液泡中，决定花/果实颜色</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">中心体——分裂相关</div>
+
+
+
+<ul>
+  <li><strong>结构：</strong><span class="highlight">无膜</span>，两个垂直中心粒</li>
+
+
+
+
+  <li><strong>功能：</strong>与有丝分裂纺锤体形成有关</li>
+
+
+
+
+  <li><strong>分布：</strong><span class="highlight">动物和低等植物</span>（高等植物无）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<p class="sub-heading">分泌蛋白合成运输路径（重要！）</p>
+
+
+
+
+
+<ol class='step-list'>
+  <li><strong>核糖体：</strong>氨基酸为原料合成肽链</li>
+
+
+
+
+  <li><strong>内质网（粗面）：</strong>初步加工（折叠、糖基化），囊泡运出</li>
+
+
+
+
+  <li><strong>高尔基体：</strong>进一步加工、分类、包装，囊泡运至细胞膜</li>
+
+
+
+
+  <li><strong>细胞膜：</strong>囊泡与膜融合→<span class="highlight">胞吐</span>释放</li>
+
+
+
+
+</ol>
+
+
+
+<p style="margin-top:8px">整个过程需要<span class="highlight">线粒体</span>提供ATP。膜面积变化：内质网膜减小，高尔基体膜基本不变，细胞膜增大。</p>
+
+
+
+
+<div class="experiment-box">
+<div class="exp-title">观察叶绿体和线粒体</div>
+
+
+
+<ul>
+  <li><strong>叶绿体：</strong>菠菜叶（或黑藻叶）直接装片观察</li>
+
+
+
+
+  <li><strong>线粒体：</strong><span class="highlight">健那绿染液</span>（活体染色）→蓝绿色，可用口腔上皮细胞</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>3.3 细胞核的结构和功能</summary>
+
+
+
+<div class="section-content">
+
+<table class='summary-table'>
+  
+
+<tr>
+    <th>结构</th>
+
+    <th>特点</th>
+
+    <th>功能</th>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>核膜</strong></td>
+
+    <td>双层膜，外膜与内质网相连</td>
+
+    <td>将核内物质与细胞质分开</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>核孔</strong></td>
+
+    <td>核膜上孔道，<span class="highlight">有选择性</span></td>
+
+    <td>大分子（mRNA、蛋白质）进出通道</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>核仁</strong></td>
+
+    <td>折光性强的球形结构</td>
+
+    <td>与<span class="highlight">rRNA合成和核糖体形成</span>有关</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>染色质</strong></td>
+
+    <td>DNA+蛋白质</td>
+
+    <td>遗传物质的载体</td>
+
+  </tr>
+
+
+</table>
+
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">染色质与染色体关系</div>
+
+
+
+<ul>
+  <li><strong>染色质：</strong>间期，细丝状</li>
+
+
+
+
+  <li><strong>染色体：</strong>分裂期，杆状/圆柱状</li>
+
+
+
+
+  <li><strong>关系：</strong><span class="highlight">同种物质</span>在细胞<span class="highlight">不同时期</span>的两种形态（化学成分都是DNA+蛋白质）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">细胞核功能</div>
+
+
+
+<ul>
+  <li>是<span class="highlight">遗传信息库</span></li>
+
+
+
+
+  <li>是细胞<span class="highlight">代谢和遗传的控制中心</span></li>
+
+
+
+
+  <li>无核细胞一般不能长期存活（成熟红细胞约120天）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="experiment-box">
+<div class="exp-title">细胞核功能验证实验</div>
+
+
+
+<ul>
+  <li><strong>伞藻嫁接：</strong>形态建成受核控制</li>
+
+
+
+
+  <li><strong>蝾螈受精卵横缢：</strong>有核部分能分裂分化</li>
+
+
+
+
+  <li><strong>变形虫切割：</strong>有核部分正常生活</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ============================================================ -->
+
+
+<!-- ================================================================ -->
+<!-- ================================================================ -->
+<details class="chapter">
+
+<!-- ================================================================ -->
+<!--                   重要章节，请重点复习                             -->
+<!-- ================================================================ -->
+<summary>第4章 细胞的物质输入和输出</summary>
+
+
+
+<div class="chapter-content">
+<p style="color:#7f6b8f;font-size:0.9rem;margin-bottom:16px">物质进出细胞的三种方式：<span class="highlight">被动运输</span>（自由扩散+协助扩散，不需能）→<span class="highlight">主动运输</span>（需能）→<span class="highlight">胞吞胞吐</span>（大分子）。质壁分离实验是重点。</p>
+
+
+
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>4.1 被动运输</summary>
+
+
+
+<div class="section-content">
+<div class="concept-card">
+
+<div class="card-title">自由扩散</div>
+
+
+
+<ul>
+  <li>方向：<span class="highlight">高浓度→低浓度</span>（顺浓度梯度）</li>
+
+
+
+
+  <li>不需载体蛋白，不需能量</li>
+
+
+
+
+  <li>实例：O₂、CO₂、甘油、乙醇、苯、水分子</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">协助扩散</div>
+
+
+
+<ul>
+  <li>方向：高浓度→低浓度（顺浓度梯度）</li>
+
+
+
+
+  <li>需载体蛋白或通道蛋白，不需能量</li>
+
+
+
+
+  <li>实例：葡萄糖进入红细胞、离子通道</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="experiment-box">
+<div class="exp-title">质壁分离与复原实验（核心实验！）</div>
+
+
+
+<ul>
+  <li><strong>材料：</strong>紫色洋葱外表皮（有大液泡，含花青素）</li>
+
+
+
+
+  <li><strong>试剂：</strong>0.3g/mL蔗糖溶液（高渗）</li>
+
+
+
+
+  <li><strong>步骤：</strong>正常装片→滴蔗糖观察质壁分离→滴清水观察复原</li>
+
+
+
+
+  <li><strong>现象：</strong>蔗糖→液泡缩小颜色变深；清水→液泡恢复</li>
+
+
+
+
+  <li><strong>原理：</strong>蔗糖浓度>细胞液浓度→失水质壁分离；反之吸水复原</li>
+
+
+
+
+  <li><strong>证明：</strong>①细胞是活的 ②原生质层有选择透过性（相当于半透膜）③细胞壁全透性</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="warning-box">
+
+<p><strong>关键：</strong>①选活细胞 ②蔗糖浓度不宜过高（超50%细胞死亡不能复原）③原生质层=细胞膜+液泡膜+两膜间细胞质</p>
+
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>4.2 主动运输与胞吞胞吐</summary>
+
+
+
+<div class="section-content">
+<div class="concept-card">
+
+<div class="card-title">主动运输</div>
+
+
+
+<ul>
+  <li>方向：<span class="highlight">低浓度→高浓度</span>（逆浓度梯度）</li>
+
+
+
+
+  <li>条件：需<span class="highlight">载体蛋白</span>+需<span class="highlight">ATP能量</span></li>
+
+
+
+
+  <li>实例：Na⁺/K⁺泵；小肠吸收葡萄糖和氨基酸；根吸收矿质离子</li>
+
+
+
+
+  <li>意义：主动选择吸收所需物质，排出废物和有害物质</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+<table class='compare-table'>
+  
+
+<tr>
+    <th>方式</th>
+
+    <th>过程</th>
+
+    <th>实例</th>
+
+    <th>特点</th>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>胞吞</strong></td>
+
+    <td>细胞膜内陷→包裹物质→囊泡进入</td>
+
+    <td>白细胞吞噬病菌</td>
+
+    <td>需能量，不需载体<br>体现膜<span class="highlight">流动性</span></td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>胞吐</strong></td>
+
+    <td>囊泡与细胞膜融合→释放内容物</td>
+
+    <td>分泌蛋白、神经递质</td>
+
+    <td>需能量，不需载体<br>体现膜<span class="highlight">流动性</span></td>
+
+  </tr>
+
+
+</table>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ============================================================ -->
+
+
+<!-- ================================================================ -->
+<!-- ================================================================ -->
+<details class="chapter">
+
+<!-- ================================================================ -->
+<!--                   重要章节，请重点复习                             -->
+<!-- ================================================================ -->
+<summary>第5章 细胞的能量供应和利用</summary>
+
+
+
+<div class="chapter-content">
+<p style="color:#7f6b8f;font-size:0.9rem;margin-bottom:16px">核心代谢章节：<span class="highlight">酶→ATP→细胞呼吸→光合作用</span>。理解酶的作用机制、ATP结构功能、有氧/无氧呼吸过程、光合作用全过程——合格考必考！</p>
+
+
+
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>5.1 酶——降低活化能的生物催化剂</summary>
+
+
+
+<div class="section-content">
+<div class="concept-card">
+
+<div class="card-title">酶的本质和特性</div>
+
+
+
+<ul>
+  <li>来源：活细胞产生；化学本质：绝大多数是<span class="highlight">蛋白质</span>，少数是<span class="highlight">RNA</span>（核酶）</li>
+
+
+
+
+  <li><strong>高效性：</strong>催化效率远高于无机催化剂（降低活化能更多）</li>
+
+
+
+
+  <li><strong>专一性：</strong>一种酶只能催化一种或一类反应</li>
+
+
+
+
+  <li><strong>条件温和：</strong>需要适宜温度和pH</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">影响酶活性的因素</div>
+
+
+
+<ul>
+  <li><strong>温度：</strong>低温→活性降低（<span class="highlight">可恢复</span>）；高温→变性失活（<span class="highlight">不可恢复</span>）</li>
+
+
+
+
+  <li><strong>pH：</strong>最适pH不同（胃蛋白酶约1.5，胰蛋白酶约8~9）；过酸过碱→失活</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="warning-box">
+
+<p><strong>低温vs高温：</strong>低温只是抑制（可恢复），高温/强酸强碱是变性（不可逆）。酶制剂要低温保存。酶不能改变反应平衡点，只能降低活化能加速反应。</p>
+
+
+
+
+
+</div>
+
+<div class="experiment-box">
+<div class="exp-title">比较H₂O₂在不同条件下的分解（验证高效性）</div>
+
+
+
+<ul>
+  <li>材料：新鲜肝脏研磨液（过氧化氢酶）、FeCl₃溶液、H₂O₂溶液</li>
+
+
+
+
+  <li>结果：加肝脏研磨液的试管气泡多且快，带火星卫生香复燃剧烈</li>
+
+
+
+
+  <li>结论：酶具有高效性</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="experiment-box">
+<div class="exp-title">探究温度对淀粉酶活性的影响</div>
+
+
+
+<ul>
+  <li>用不同温度梯度，用<span class="highlight">碘液</span>检验（不能用斐林试剂——加热会改变温度变量！）</li>
+
+
+
+
+  <li>蓝色→淀粉未被水解；不显蓝色→淀粉已水解</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>5.2 ATP——细胞的能量货币</summary>
+
+
+
+<div class="section-content">
+<div class="concept-card">
+
+<div class="card-title">ATP的结构</div>
+
+
+
+<ul>
+  <li>中文名：三磷酸腺苷；结构简式：<span class="highlight">A–P~P~P</span></li>
+
+
+
+
+  <li>A=腺苷（腺嘌呤+核糖）；P=磷酸基团；~=<span class="highlight">高能磷酸键</span>（2个）</li>
+
+
+
+
+  <li>远离A的高能磷酸键最不稳定，易断裂释放能量（约30.54kJ/mol）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+
+<div class="formula">
+ATP ⇌ ADP + Pi + 能量
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">ATP来源</div>
+
+
+
+<ul>
+  <li><strong>动物：</strong>全部来自<span class="highlight">细胞呼吸</span></li>
+
+
+
+
+  <li><strong>绿色植物：</strong>来自<span class="highlight">细胞呼吸</span>+<span class="highlight">光合作用</span>（光反应）</li>
+
+
+
+
+  <li>ATP在细胞中含量很少但转化极快，处于动态平衡</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="warning-box">
+
+<p><strong>ATP与ADP转化不是可逆反应！</strong>催化酶不同（水解酶vs合成酶）、场所不同、能量来源/去向不同。</p>
+
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>5.3 细胞呼吸</summary>
+
+
+
+<div class="section-content">
+<p class="sub-heading">有氧呼吸</p>
+
+
+
+
+
+
+<div class="formula">
+C₆H₁₂O₆ + 6H₂O + 6O₂ →(酶)→ 6CO₂ + 12H₂O + 约38ATP
+
+</div>
+
+
+<ol class='step-list'>
+  <li><strong>第一阶段（糖酵解）——细胞质基质：</strong>葡萄糖→2丙酮酸+4[H]+少量ATP(2)。<span class="highlight">不需O₂</span></li>
+
+
+
+
+  <li><strong>第二阶段（柠檬酸循环）——线粒体基质：</strong>2丙酮酸+6H₂O→6CO₂+20[H]+少量ATP(2)。不需O₂，<span class="highlight">CO₂在此产生</span></li>
+
+
+
+
+  <li><strong>第三阶段（氧化磷酸化）——线粒体内膜：</strong>24[H]+6O₂→12H₂O+大量ATP(34)。<span class="highlight">需O₂，H₂O在此产生</span></li>
+
+
+
+
+</ol>
+
+
+
+<p class="sub-heading">无氧呼吸</p>
+
+
+
+
+
+<table class='compare-table'>
+  
+
+<tr>
+    <th>类型</th>
+
+    <th>反应式</th>
+
+    <th>代表生物</th>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>产酒精+CO₂</strong></td>
+
+    <td>C₆H₁₂O₆→(酶)→2C₂H₅OH+2CO₂+少量能量</td>
+
+    <td>酵母菌、大多数植物</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>产乳酸</strong></td>
+
+    <td>C₆H₁₂O₆→(酶)→2C₃H₆O₃+少量能量</td>
+
+    <td>动物、乳酸菌、马铃薯块茎</td>
+
+  </tr>
+
+
+</table>
+
+
+<p>无氧呼吸全过程在<span class="highlight">细胞质基质</span>进行。</p>
+
+
+
+
+<div class="warning-box">
+
+<p><strong>有氧呼吸场所不只线粒体！</strong>第一阶段在细胞质基质。CO₂产生于第二阶段（线粒体基质），H₂O产生于第三阶段（线粒体内膜）。</p>
+
+
+
+
+
+</div>
+
+<div class="experiment-box">
+<div class="exp-title">探究酵母菌呼吸方式</div>
+
+
+
+<ul>
+  <li><strong>酵母菌：</strong>兼性厌氧型</li>
+
+
+
+
+  <li><strong>CO₂检测：</strong>①澄清石灰水→变浑浊 ②<span class="highlight">溴麝香草酚蓝水溶液</span>→蓝变绿变黄</li>
+
+
+
+
+  <li><strong>酒精检测：</strong>酸性条件下<span class="highlight">重铬酸钾</span>→橙色变<span class="highlight">灰绿色</span></li>
+
+
+
+
+  <li><strong>设计：</strong>有氧组通入经NaOH除CO₂的空气；无氧组密封</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">细胞呼吸原理应用</div>
+
+
+
+<ul>
+  <li>包扎伤口：透气纱布→抑制厌氧菌</li>
+
+
+
+
+  <li>种子储存：低温、低氧（非无氧）、干燥</li>
+
+
+
+
+  <li>果蔬保鲜：低温、低氧、一定湿度</li>
+
+
+
+
+  <li>花盆松土/稻田排水：增加氧气，促进有氧呼吸</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>5.4 光合作用</summary>
+
+
+
+<div class="section-content">
+<div class="experiment-box">
+<div class="exp-title">绿叶中色素的提取和分离（纸层析法）</div>
+
+
+
+<ul>
+  <li><strong>提取：</strong>色素溶于<span class="highlight">无水乙醇</span>（有机溶剂）</li>
+
+
+
+
+  <li><strong>分离：</strong>不同色素在<span class="highlight">层析液</span>中溶解度不同→扩散速率不同</li>
+
+
+
+
+  <li>加<span class="highlight">SiO₂</span>助研磨；加<span class="highlight">CaCO₃</span>防叶绿素被破坏</li>
+
+
+
+
+  <li><strong>滤纸条从上到下：</strong>胡萝卜素(橙黄)→叶黄素(黄)→叶绿素a(蓝绿)→叶绿素b(黄绿)</li>
+
+
+
+
+  <li><strong>注意：</strong>滤液细线<span class="highlight">不能触及</span>层析液！</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<p class="sub-heading">光反应与暗反应比较</p>
+
+
+
+
+
+<table class='compare-table'>
+  
+
+<tr>
+    <th>项目</th>
+
+    <th>光反应</th>
+
+    <th>暗反应（碳反应/卡尔文循环）</th>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>场所</strong></td>
+
+    <td>类囊体薄膜</td>
+
+    <td>叶绿体基质</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>条件</strong></td>
+
+    <td>需光、色素、酶、水</td>
+
+    <td>需酶、[H]、ATP；<span class="highlight">有无光均可</span>（但需光反应产物）</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>物质变化</strong></td>
+
+    <td>H₂O光解→[H]+O₂；ADP+Pi→ATP</td>
+
+    <td>CO₂固定(CO₂+C₅→2C₃)；C₃还原→(CH₂O)+C₅</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>能量</strong></td>
+
+    <td>光能→ATP活跃化学能</td>
+
+    <td>ATP活跃化学能→有机物稳定化学能</td>
+
+  </tr>
+
+
+</table>
+
+
+
+<div class="formula">
+总反应：6CO₂ + 12H₂O →(光能,叶绿体)→ C₆H₁₂O₆ + 6O₂ + 6H₂O
+
+</div>
+
+<div class="warning-box">
+
+<p><strong>O₂来源：</strong>光合作用释放的O₂全部来自<span class="highlight">H₂O</span>（不是CO₂！已被¹⁸O实验证实）。</p>
+
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">影响光合作用的因素</div>
+
+
+
+<ul>
+  <li><strong>光照强度：</strong>光补偿点（光合=呼吸）；光饱和点</li>
+
+
+
+
+  <li><strong>CO₂浓度：</strong>CO₂补偿点和饱和点</li>
+
+
+
+
+  <li><strong>温度：</strong>影响酶活性（主要暗反应酶）</li>
+
+
+
+
+  <li><strong>水分：</strong>缺水→气孔关闭→CO₂不足</li>
+
+
+
+
+  <li><strong>矿质元素：</strong>N、Mg（叶绿素）、P（ATP）等</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">化能合成作用</div>
+
+
+
+<ul>
+  <li>利用体外<span class="highlight">无机物氧化</span>释放的能量合成有机物</li>
+
+
+
+
+  <li>代表：<span class="highlight">硝化细菌</span>（NH₃→HNO₂→HNO₃，利用化学能合成有机物）</li>
+
+
+
+
+  <li>自养型：光能自养（植物、蓝藻）+化能自养（硝化细菌）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ============================================================ -->
+
+
+<!-- ================================================================ -->
+<!-- ================================================================ -->
+<details class="chapter">
+
+<!-- ================================================================ -->
+<!--                   重要章节，请重点复习                             -->
+<!-- ================================================================ -->
+<summary>第6章 细胞的生命历程</summary>
+
+
+
+<div class="chapter-content">
+<p style="color:#7f6b8f;font-size:0.9rem;margin-bottom:16px">细胞的一生：<span class="highlight">增殖→分化→衰老→凋亡</span>。重点：有丝分裂全过程、细胞分化本质（基因选择性表达）、凋亡vs坏死。</p>
+
+
+
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>6.1 细胞增殖——有丝分裂</summary>
+
+
+
+<div class="section-content">
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">细胞周期</div>
+
+
+
+<ul>
+  <li>定义：连续分裂的细胞，从一次分裂完成到下一次分裂完成</li>
+
+
+
+
+  <li><strong>间期</strong>（90~95%）：G₁期（蛋白质合成）→S期（<span class="highlight">DNA复制</span>）→G₂期（准备）</li>
+
+
+
+
+  <li><strong>分裂期</strong>（5~10%）：前期→中期→后期→末期</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<p class="sub-heading">有丝分裂各时期特征（以植物细胞为例）</p>
+
+
+
+
+
+<ol class='step-list'>
+  <li><strong>间期：</strong>DNA复制和有关蛋白质合成→每条染色体含2条<span class="highlight">姐妹染色单体</span>（通过着丝粒连接）</li>
+
+
+
+
+  <li><strong>前期：</strong>染色质→染色体；<span class="highlight">核膜核仁消失</span>；纺锤体形成</li>
+
+
+
+
+  <li><strong>中期：</strong>着丝粒排列在<span class="highlight">赤道板</span>；形态最清晰，<span class="highlight">观察最佳时期</span></li>
+
+
+
+
+  <li><strong>后期：</strong>着丝粒分裂→<span class="highlight">姐妹染色单体分开</span>→染色体数加倍(2N→4N)→移向两极</li>
+
+
+
+
+  <li><strong>末期：</strong>染色体→染色质；核膜核仁重现；<span class="highlight">细胞板</span>形成→新细胞壁</li>
+
+
+
+
+</ol>
+
+
+
+
+<table class='compare-table'>
+  
+
+<tr>
+    <th>项目</th>
+
+    <th>植物</th>
+
+    <th>动物</th>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>纺锤体</strong></td>
+
+    <td>细胞两极发出纺锤丝</td>
+
+    <td>中心体参与，发出星射线</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>子细胞分开</strong></td>
+
+    <td>赤道板→<span class="highlight">细胞板</span>→细胞壁</td>
+
+    <td>细胞膜<span class="highlight">向内凹陷</span>缢裂</td>
+
+  </tr>
+
+
+</table>
+
+
+<table class='summary-table'>
+  
+
+<tr>
+    <th>时期</th>
+
+    <th>染色体数</th>
+
+    <th>染色单体</th>
+
+    <th>DNA数</th>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td>间期(G₁)</td>
+
+    <td>2N</td>
+
+    <td>0</td>
+
+    <td>2N</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td>间期(S后)</td>
+
+    <td>2N</td>
+
+    <td>4N</td>
+
+    <td>4N</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td>前期</td>
+
+    <td>2N</td>
+
+    <td>4N</td>
+
+    <td>4N</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td>中期</td>
+
+    <td>2N</td>
+
+    <td>4N</td>
+
+    <td>4N</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td>后期</td>
+
+    <td>4N</td>
+
+    <td>0</td>
+
+    <td>4N</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td>末期</td>
+
+    <td>2N</td>
+
+    <td>0</td>
+
+    <td>2N</td>
+
+  </tr>
+
+
+</table>
+
+<div class="experiment-box">
+<div class="exp-title">观察根尖分生组织有丝分裂</div>
+
+
+
+<ul>
+  <li><strong>材料：</strong>洋葱根尖（分生区细胞方形、排列紧密）</li>
+
+
+
+
+  <li><strong>步骤：</strong>解离（15%HCl+95%酒精1:1）→<span class="highlight">漂洗</span>（清水10min）→染色（龙胆紫或醋酸洋红）→制片（按压分散）</li>
+
+
+
+
+  <li><strong>注意：</strong>解离杀死并固定细胞，<span class="highlight">不能看到连续分裂过程</span>！</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>6.2 细胞分化</summary>
+
+
+
+<div class="section-content">
+<div class="concept-card">
+
+<div class="card-title">细胞分化</div>
+
+
+
+<ul>
+  <li><strong>定义：</strong>在个体发育中，细胞在形态、结构和功能发生<span class="highlight">稳定性差异</span></li>
+
+
+
+
+  <li><strong>实质：</strong><span class="highlight">基因的选择性表达</span>（<strong>遗传物质不变！</strong>DNA不变）</li>
+
+
+
+
+  <li><strong>时间：</strong>整个生命过程，<span class="highlight">胚胎期</span>最旺盛</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">细胞全能性</div>
+
+
+
+<ul>
+  <li>已经分化的细胞仍具有<span class="highlight">发育成完整个体</span>的潜能</li>
+
+
+
+
+  <li>植物细胞：高度分化仍具全能性（植物组织培养原理）</li>
+
+
+
+
+  <li>动物：体细胞全能性受限，但<span class="highlight">细胞核</span>具全能性（克隆羊多莉）</li>
+
+
+
+
+  <li>全能性：受精卵>早期胚胎>生殖细胞>体细胞（<span class="highlight">分化程度越低全能性越高</span>）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>6.3 衰老和死亡</summary>
+
+
+
+<div class="section-content">
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">衰老特征</div>
+
+
+
+<ul>
+  <li>水分减少→体积变小、代谢减慢</li>
+
+
+
+
+  <li>酶活性降低→白发（酪氨酸酶活性低）</li>
+
+
+
+
+  <li>色素积累→老年斑（脂褐素）</li>
+
+
+
+
+  <li>呼吸减慢→核体积增大、核膜内折、染色质收缩</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+<table class='compare-table'>
+  
+
+<tr>
+    <th>项目</th>
+
+    <th>细胞凋亡</th>
+
+    <th>细胞坏死</th>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>原因</strong></td>
+
+    <td>由<span class="highlight">基因</span>决定，主动</td>
+
+    <td>不利因素，被动</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>对机体</strong></td>
+
+    <td><span class="highlight">有利</span>（正常生理过程）</td>
+
+    <td><span class="highlight">有害</span>（常引起炎症）</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>实例</strong></td>
+
+    <td>胎儿手指间细胞凋亡；蝌蚪尾消失</td>
+
+    <td>创伤坏死；缺血坏死</td>
+
+  </tr>
+
+
+</table>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+
+<!-- ================================================================ -->
+<h2 class="section-title" id="bx2">必修二：遗传与进化</h2>
+<p style="color:#7f6b8f;font-size:0.95rem;margin-bottom:16px">必修二研究<span class="highlight">遗传变异</span>和<span class="highlight">生物进化</span>。核心线索：基因发现→基因位置→基因本质→基因表达→基因变化→进化。</p>
+
+
+
+
+
+<!-- ============================================================ -->
+
+
+<!-- ================================================================ -->
+<!-- ================================================================ -->
+<details class="chapter">
+
+<!-- ================================================================ -->
+<!--                   重要章节，请重点复习                             -->
+<!-- ================================================================ -->
+<summary>第1章 遗传因子的发现</summary>
+
+
+
+<div class="chapter-content">
+<p style="color:#7f6b8f;font-size:0.9rem;margin-bottom:16px">孟德尔通过豌豆杂交实验发现了<span class="highlight">分离定律</span>和<span class="highlight">自由组合定律</span>，奠定了遗传学基础。</p>
+
+
+
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>1.1 孟德尔分离定律</summary>
+
+
+
+<div class="section-content">
+<div class="concept-card">
+
+<div class="card-title">豌豆优点</div>
+
+
+
+<ul>
+  <li><span class="highlight">自花传粉</span>、闭花授粉→自然状态下为纯种</li>
+
+
+
+
+  <li>有多对易于区分的<span class="highlight">相对性状</span></li>
+
+
+
+
+  <li>花大便于人工杂交</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">基本概念</div>
+
+
+
+<ul>
+  <li><strong>相对性状：</strong>同种生物同一性状的不同表现类型</li>
+
+
+
+
+  <li><strong>显性性状：</strong>F₁中表现的性状；<strong>隐性性状：</strong>F₁中未表现的性状</li>
+
+
+
+
+  <li><strong>性状分离：</strong>杂合后代同时出现显性和隐性的现象</li>
+
+
+
+
+  <li><strong>纯合子：</strong>基因型相同（如AA、aa），自交后代不分离</li>
+
+
+
+
+  <li><strong>杂合子：</strong>基因型不同（如Aa），自交后代分离</li>
+
+
+
+
+  <li><strong>基因型（AA/Aa/aa）vs表现型</strong></li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+
+<div class="formula">
+P: 高茎(DD)×矮茎(dd) → F₁: 高茎(Dd) → F₁自交 → F₂: 高:矮=3:1（基因型 DD:Dd:dd=1:2:1）
+
+</div>
+
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">分离定律实质</div>
+
+
+
+<ul>
+  <li>在<span class="highlight">减Ⅰ后期</span>，等位基因随<span class="highlight">同源染色体分离</span>而分开</li>
+
+
+
+
+  <li>测交：F₁×隐性纯合子→后代1:1验证假说</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>1.2 自由组合定律</summary>
+
+
+
+<div class="section-content">
+
+
+<div class="formula">
+P: 黄圆(YYRR)×绿皱(yyrr) → F₁: 黄圆(YyRr) → F₁自交 → F₂: 9:3:3:1
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">自由组合定律实质</div>
+
+
+
+<ul>
+  <li>减Ⅰ后期<span class="highlight">非同源染色体上的非等位基因</span>自由组合</li>
+
+
+
+
+  <li>适用范围：仅适用于非同源染色体上的非等位基因</li>
+
+
+
+
+  <li>YyRr个体产生配子种类=2²=4种（YR、Yr、yR、yr）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="warning-box">
+
+<p><strong>自由组合定律只适用于非同源染色体上的非等位基因！</strong>同一染色体上的连锁基因不遵循自由组合。</p>
+
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ============================================================ -->
+
+
+<!-- ================================================================ -->
+<!-- ================================================================ -->
+<details class="chapter">
+
+<!-- ================================================================ -->
+<!--                   重要章节，请重点复习                             -->
+<!-- ================================================================ -->
+<summary>第2章 基因和染色体的关系</summary>
+
+
+
+<div class="chapter-content">
+<p style="color:#7f6b8f;font-size:0.9rem;margin-bottom:16px">核心：<span class="highlight">减数分裂</span>→<span class="highlight">受精作用</span>→<span class="highlight">基因在染色体上</span>（摩尔根）→<span class="highlight">伴性遗传</span>。</p>
+
+
+
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>2.1 减数分裂和受精作用</summary>
+
+
+
+<div class="section-content">
+<div class="concept-card">
+
+<div class="card-title">减数分裂概念</div>
+
+
+
+<ul>
+  <li>范围：进行<span class="highlight">有性生殖</span>的生物</li>
+
+
+
+
+  <li>特点：<span class="highlight">染色体复制1次</span>，细胞<span class="highlight">连续分裂2次</span></li>
+
+
+
+
+  <li>结果：染色体数减半（2N→N）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<p class="sub-heading">减数第一次分裂——同源染色体分离</p>
+
+
+
+
+
+<ol class='step-list'>
+  <li><strong>间期：</strong>DNA复制→每条染色体含2条姐妹染色单体</li>
+
+
+
+
+  <li><strong>前期Ⅰ：</strong><span class="highlight">同源染色体联会</span>→<span class="highlight">四分体</span>（可发生<span class="highlight">交叉互换</span>）</li>
+
+
+
+
+  <li><strong>中期Ⅰ：</strong>同源染色体排列在赤道板<span class="highlight">两侧</span></li>
+
+
+
+
+  <li><strong>后期Ⅰ：</strong><span class="highlight">同源染色体分离</span>→染色体数减半(2N→N)（非同源染色体自由组合）</li>
+
+
+
+
+  <li><strong>末期Ⅰ：</strong>形成2个子细胞（N条染色体，但每条含2条染色单体）</li>
+
+
+
+
+</ol>
+
+
+
+<p class="sub-heading">减数第二次分裂——姐妹染色单体分离</p>
+
+
+
+
+
+<p>过程类似有丝分裂但<span class="highlight">无同源染色体</span>。<strong>后期Ⅱ：</strong>着丝粒分裂→<span class="highlight">姐妹染色单体分开</span>。</p>
+
+
+
+
+<div class="warning-box">
+
+<p><strong>关键区分：</strong>减Ⅰ后期→<span class="highlight">同源染色体</span>分离；减Ⅱ后期→<span class="highlight">姐妹染色单体</span>分离；有丝分裂后期→也是<span class="highlight">姐妹染色单体</span>分离。</p>
+
+
+
+
+
+</div>
+
+
+<table class='compare-table'>
+  
+
+<tr>
+    <th>项目</th>
+
+    <th>精子形成</th>
+
+    <th>卵细胞形成</th>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>场所</strong></td>
+
+    <td>睾丸</td>
+
+    <td>卵巢</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>结果</strong></td>
+
+    <td>1精原细胞→4精子</td>
+
+    <td>1卵原细胞→1卵+3极体</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>细胞质分裂</strong></td>
+
+    <td>均等</td>
+
+    <td>不均等（卵获大部份质）</td>
+
+  </tr>
+
+
+</table>
+
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">受精作用意义</div>
+
+
+
+<ul>
+  <li>精卵融合→<span class="highlight">染色体数恢复(2N)</span></li>
+
+
+
+
+  <li><span class="highlight">减数分裂+受精</span>→保证前后代染色体数目恒定</li>
+
+
+
+
+  <li>增加变异（配子多样性→后代多样性）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>2.2 基因在染色体上</summary>
+
+
+
+<div class="section-content">
+<div class="concept-card">
+
+<div class="card-title">萨顿假说</div>
+
+
+
+<ul>
+  <li>方法：<span class="highlight">类比推理</span></li>
+
+
+
+
+  <li>观点：基因在<span class="highlight">染色体</span>上</li>
+
+
+
+
+  <li>依据：基因和染色体的行为存在平行关系</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">摩尔根果蝇实验（假说—演绎法）</div>
+
+
+
+<ul>
+  <li>材料：果蝇（易饲养、繁殖快、染色体少）</li>
+
+
+
+
+  <li>红眼雌×白眼雄→F₁全红眼→F₁交配→F₂白眼<span class="highlight">全雄性</span></li>
+
+
+
+
+  <li>解释：眼色基因在<span class="highlight">X染色体</span>上，Y无等位基因</li>
+
+
+
+
+  <li>结论：<span class="highlight">基因在染色体上呈线性排列</span></li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>2.3 伴性遗传</summary>
+
+
+
+<div class="section-content">
+
+<table class='compare-table'>
+  
+
+<tr>
+    <th>类型</th>
+
+    <th>特点</th>
+
+    <th>实例</th>
+
+    <th>口诀</th>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>伴X隐性</strong></td>
+
+    <td>男多女少；交叉遗传<br>女患者之父/子必病</td>
+
+    <td>红绿色盲<br>血友病</td>
+
+    <td>母病子必病<br>女病父必病</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>伴X显性</strong></td>
+
+    <td>女多男少；连续遗传<br>男患者之母/女必病</td>
+
+    <td>抗维生素D佝偻病</td>
+
+    <td>父病女必病<br>子病母必病</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>伴Y</strong></td>
+
+    <td>全男性；传男不传女</td>
+
+    <td>外耳道多毛症</td>
+
+    <td>父传子子传孙</td>
+
+  </tr>
+
+
+</table>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ============================================================ -->
+
+
+<!-- ================================================================ -->
+<!-- ================================================================ -->
+<details class="chapter">
+
+<!-- ================================================================ -->
+<!--                   重要章节，请重点复习                             -->
+<!-- ================================================================ -->
+<summary>第3章 基因的本质</summary>
+
+
+
+<div class="chapter-content">
+<p style="color:#7f6b8f;font-size:0.9rem;margin-bottom:16px">回答"基因是什么"：<span class="highlight">DNA是主要遗传物质</span>→双螺旋结构→半保留复制→基因=有遗传效应的DNA片段。</p>
+
+
+
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>3.1 DNA是主要的遗传物质</summary>
+
+
+
+<div class="section-content">
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">肺炎链球菌转化实验</div>
+
+
+
+<ul>
+  <li><strong>格里菲斯（体内）：</strong>加热杀死的S型菌+活R型菌→小鼠死亡，有活S型菌。结论：存在"<span class="highlight">转化因子</span>"（但未证明是什么）</li>
+
+
+
+
+  <li><strong>艾弗里（体外）：</strong>分离S型菌各成分→只有<span class="highlight">DNA</span>能转化R型。DNA酶处理→转化能力消失。结论：<span class="highlight">DNA是遗传物质</span></li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">噬菌体侵染实验（赫尔希和蔡斯）</div>
+
+
+
+<ul>
+  <li><strong>方法：</strong>放射性同位素标记（³²P标记DNA，³⁵S标记蛋白质）</li>
+
+
+
+
+  <li>³²P标记→放射性主要在沉淀（DNA进入细菌）</li>
+
+
+
+
+  <li>³⁵S标记→放射性主要在上清（蛋白质未进入）</li>
+
+
+
+
+  <li><strong>结论：</strong><span class="highlight">DNA是遗传物质</span></li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">DNA是主要的遗传物质</div>
+
+
+
+<ul>
+  <li>绝大多数生物遗传物质是<span class="highlight">DNA</span></li>
+
+
+
+
+  <li>少数病毒（如HIV、TMV）遗传物质是<span class="highlight">RNA</span></li>
+
+
+
+
+  <li>有细胞结构的生物遗传物质都是DNA</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>3.2 DNA的结构</summary>
+
+
+
+<div class="section-content">
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">双螺旋结构（沃森和克里克，1953）</div>
+
+
+
+<ul>
+  <li>两条<span class="highlight">反向平行</span>脱氧核苷酸链</li>
+
+
+
+
+  <li>外侧骨架：磷酸+脱氧核糖<span class="highlight">交替连接</span></li>
+
+
+
+
+  <li>内侧碱基互补配对：<span class="highlight">A=T</span>（2个氢键）、<span class="highlight">CG</span>（3个氢键）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">DNA结构特性</div>
+
+
+
+<ul>
+  <li><strong>稳定性：</strong>骨架和碱基互补配对</li>
+
+
+
+
+  <li><strong>多样性：</strong>碱基对排列顺序千变万化（n个碱基对→4种排列）</li>
+
+
+
+
+  <li><strong>特异性：</strong>每个DNA有其特定碱基序列</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">碱基数量关系</div>
+
+
+
+<ul>
+  <li>A=T，C=G；A+G=T+C=50%（嘌呤=嘧啶）</li>
+
+
+
+
+  <li>(A+T)/(C+G)比值反映物种特异性</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>3.3 DNA的复制</summary>
+
+
+
+<div class="section-content">
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">半保留复制</div>
+
+
+
+<ul>
+  <li><strong>方式：</strong>以亲代DNA两条链为模板→合成互补子链→子代DNA含一条母链+一条新链</li>
+
+
+
+
+  <li><strong>条件：</strong>模板（DNA两条链）、原料（4种脱氧核苷酸）、能量（ATP）、酶（<span class="highlight">解旋酶</span>+<span class="highlight">DNA聚合酶</span>）</li>
+
+
+
+
+  <li><strong>特点：</strong>边解旋边复制；半保留复制</li>
+
+
+
+
+  <li><strong>时间：</strong>有丝分裂间期和减I前间期</li>
+
+
+
+
+  <li><strong>验证：</strong>梅塞尔森和斯塔尔用¹⁵N标记（密度梯度离心）证实</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>3.4 基因是有遗传效应的DNA片段</summary>
+
+
+
+<div class="section-content">
+<div class="concept-card">
+
+<div class="card-title">基因与DNA、染色体关系</div>
+
+
+
+<ul>
+  <li>基因=<span class="highlight">有遗传效应的DNA片段</span></li>
+
+
+
+
+  <li>每个DNA分子上有<span class="highlight">多个</span>基因</li>
+
+
+
+
+  <li>染色体是DNA的<span class="highlight">主要载体</span></li>
+
+
+
+
+  <li>基因在染色体上<span class="highlight">线性排列</span></li>
+
+
+
+
+  <li>关系：<span class="highlight">染色体>DNA>基因>脱氧核苷酸</span></li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ============================================================ -->
+
+
+<!-- ================================================================ -->
+<!-- ================================================================ -->
+<details class="chapter">
+
+<!-- ================================================================ -->
+<!--                   重要章节，请重点复习                             -->
+<!-- ================================================================ -->
+<summary>第4章 基因的表达</summary>
+
+
+
+<div class="chapter-content">
+<p style="color:#7f6b8f;font-size:0.9rem;margin-bottom:16px">基因如何发挥作用：<span class="highlight">转录</span>（DNA→mRNA）→<span class="highlight">翻译</span>（mRNA→蛋白质）。理解中心法则、密码子、表观遗传。</p>
+
+
+
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>4.1 基因指导蛋白质的合成</summary>
+
+
+
+<div class="section-content">
+<div class="concept-card">
+
+<div class="card-title">转录（DNA→mRNA）</div>
+
+
+
+<ul>
+  <li><strong>场所：</strong>细胞核（主要）</li>
+
+
+
+
+  <li><strong>模板：</strong>DNA<span class="highlight">一条链</span>（模板链）</li>
+
+
+
+
+  <li><strong>原料：</strong>4种<span class="highlight">核糖核苷酸</span></li>
+
+
+
+
+  <li><strong>酶：</strong>RNA聚合酶</li>
+
+
+
+
+  <li><strong>碱基配对：</strong>A-U、T-A、C-G、G-C</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">翻译（mRNA→蛋白质）</div>
+
+
+
+<ul>
+  <li><strong>场所：</strong>核糖体</li>
+
+
+
+
+  <li><strong>模板：</strong>mRNA</li>
+
+
+
+
+  <li><strong>原料：</strong>约20种氨基酸</li>
+
+
+
+
+  <li><strong>运载工具：</strong>tRNA（有<span class="highlight">反密码子</span>与mRNA密码子配对）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">密码子</div>
+
+
+
+<ul>
+  <li>mRNA上<span class="highlight">3个相邻碱基</span>决定一个氨基酸</li>
+
+
+
+
+  <li>共<span class="highlight">64种</span>（4³）：61种编码氨基酸+3种<span class="highlight">终止密码子</span>（UAA、UAG、UGA）</li>
+
+
+
+
+  <li><span class="highlight">AUG</span>（甲硫氨酸）为起始密码子</li>
+
+
+
+
+  <li>密码子简并性：一种氨基酸可有多个密码子</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">中心法则</div>
+
+
+
+<ul>
+  <li>一般流向：DNA→(转录)→RNA→(翻译)→蛋白质</li>
+
+
+
+
+  <li>补充：逆转录（RNA→DNA，如HIV）；RNA复制（RNA→RNA）；朊病毒例外</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>4.2 基因表达与性状关系</summary>
+
+
+
+<div class="section-content">
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">基因控制性状两条途径</div>
+
+
+
+<ul>
+  <li><strong>间接：</strong>基因→酶合成→控制代谢→控制性状（例：<span class="highlight">白化病</span>——酪氨酸酶基因异常→不能合成黑色素）</li>
+
+
+
+
+  <li><strong>直接：</strong>基因→蛋白质结构→控制性状（例：<span class="highlight">镰刀型细胞贫血症</span>——血红蛋白基因突变→红细胞镰刀状）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">表观遗传</div>
+
+
+
+<ul>
+  <li>DNA<span class="highlight">碱基序列不变</span>，但基因表达发生<span class="highlight">可遗传</span>变化</li>
+
+
+
+
+  <li>机制：DNA甲基化、组蛋白修饰等</li>
+
+
+
+
+  <li>特点：可遗传、可逆（一定条件下）</li>
+
+
+
+
+  <li>实例：同卵双胞胎表型差异；蜜蜂蜂王/工蜂分化</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ============================================================ -->
+
+
+<!-- ================================================================ -->
+<!-- ================================================================ -->
+<details class="chapter">
+
+<!-- ================================================================ -->
+<!--                   重要章节，请重点复习                             -->
+<!-- ================================================================ -->
+<summary>第5章 基因突变及其他变异</summary>
+
+
+
+<div class="chapter-content">
+<p style="color:#7f6b8f;font-size:0.9rem;margin-bottom:16px">三种可遗传变异：<span class="highlight">基因突变</span>（基因结构改变）→<span class="highlight">基因重组</span>（基因重新组合）→<span class="highlight">染色体变异</span>（结构/数目改变）。</p>
+
+
+
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>5.1 基因突变</summary>
+
+
+
+<div class="section-content">
+<div class="concept-card">
+
+<div class="card-title">基因突变概念和特点</div>
+
+
+
+<ul>
+  <li><strong>定义：</strong>DNA中<span class="highlight">碱基对替换/增添/缺失</span>→基因结构改变</li>
+
+
+
+
+  <li><strong>时间：</strong>主要在DNA复制时（间期）</li>
+
+
+
+
+  <li><strong>五大特点：</strong>普遍性、随机性、不定向性、低频性、多害少利性</li>
+
+
+
+
+  <li><strong>诱变因素：</strong>物理（射线）、化学（亚硝酸等）、生物（病毒）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="warning-box">
+
+<p><strong>基因突变不一定导致性状改变！</strong>密码子简并性；隐性突变杂合子不表现；发生在非编码区等。</p>
+
+
+
+
+
+</div>
+
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">基因重组</div>
+
+
+
+<ul>
+  <li>有性生殖中不同性状基因的<span class="highlight">重新组合</span>（不产生新基因！）</li>
+
+
+
+
+  <li>类型：①减Ⅰ前期<span class="highlight">交叉互换</span> ②减Ⅰ后期<span class="highlight">自由组合</span></li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>5.2 染色体变异</summary>
+
+
+
+<div class="section-content">
+
+<table class='summary-table'>
+  
+
+<tr>
+    <th>结构变异类型</th>
+
+    <th>含义</th>
+
+    <th>实例</th>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>缺失</strong></td>
+
+    <td>染色体某片段丢失</td>
+
+    <td>猫叫综合征（5号缺失）</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>重复</strong></td>
+
+    <td>染色体增加某片段</td>
+
+    <td>果蝇棒状眼</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>易位</strong></td>
+
+    <td>片段移接到<span class="highlight">非同源</span>染色体</td>
+
+    <td>慢性粒细胞白血病</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>倒位</strong></td>
+
+    <td>片段位置颠倒180°</td>
+
+    <td>—</td>
+
+  </tr>
+
+
+</table>
+
+<div class="concept-card">
+
+<div class="card-title">染色体数目变异</div>
+
+
+
+<ul>
+  <li><strong>个别增减：</strong>21三体综合征（47条）；性染色体异常</li>
+
+
+
+
+  <li><strong>成倍增减：</strong>二倍体(2N)、多倍体(茎秆粗壮)、单倍体(N，<span class="highlight">高度不育</span>)</li>
+
+
+
+
+  <li><strong>秋水仙素：</strong>抑制<span class="highlight">纺锤体</span>形成→染色体加倍→诱导多倍体</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="warning-box">
+
+<p><strong>易位≠交叉互换！</strong>易位是非同源染色体之间（结构变异）；交叉互换是同源染色体之间（基因重组）。</p>
+
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>5.3 人类遗传病</summary>
+
+
+
+<div class="section-content">
+
+<table class='summary-table'>
+  
+
+<tr>
+    <th>类型</th>
+
+    <th>特点</th>
+
+    <th>实例</th>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>单基因</strong></td>
+
+    <td>一对等位基因控制</td>
+
+    <td>色盲、白化病、血友病</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>多基因</strong></td>
+
+    <td>多对基因+环境</td>
+
+    <td>高血压、冠心病、哮喘</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>染色体异常</strong></td>
+
+    <td>结构/数目异常</td>
+
+    <td>21三体、猫叫综合征</td>
+
+  </tr>
+
+
+</table>
+
+<div class="concept-card">
+
+<div class="card-title">预防措施</div>
+
+
+
+<ul>
+  <li>禁止近亲结婚（降低隐性遗传病发病率）</li>
+
+
+
+
+  <li>遗传咨询+产前诊断（羊水检查、B超、基因检测）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ============================================================ -->
+
+
+<!-- ================================================================ -->
+<!-- ================================================================ -->
+<details class="chapter">
+
+<!-- ================================================================ -->
+<!--                   重要章节，请重点复习                             -->
+<!-- ================================================================ -->
+<summary>第6章 生物的进化</summary>
+
+
+
+<div class="chapter-content">
+<p style="color:#7f6b8f;font-size:0.9rem;margin-bottom:16px">核心：<span class="highlight">共同祖先证据</span>→<span class="highlight">自然选择学说</span>→<span class="highlight">现代生物进化理论</span>→物种形成→协同进化。</p>
+
+
+
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>6.1 生物有共同祖先的证据</summary>
+
+
+
+<div class="section-content">
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">四大证据</div>
+
+
+
+<ul>
+  <li><strong>化石：</strong>最直接证据。古老地层→简单低等；晚近地层→复杂高等</li>
+
+
+
+
+  <li><strong>比较解剖学：</strong><span class="highlight">同源器官</span>（起源同、结构似、功能异，如人上肢/蝙蝠翼/鲸鳍）</li>
+
+
+
+
+  <li><strong>胚胎学：</strong>早期胚胎都有鳃裂和尾</li>
+
+
+
+
+  <li><strong>分子生物学：</strong>DNA/蛋白质差异越小→亲缘关系越近（人与黑猩猩最近）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>6.2 自然选择与适应</summary>
+
+
+
+<div class="section-content">
+<div class="concept-card">
+
+<div class="card-title">拉马克学说（被否定）</div>
+
+
+
+<ul>
+  <li>"<span class="highlight">用进废退</span>"：常用器官发达，不用退化</li>
+
+
+
+
+  <li>"<span class="highlight">获得性遗传</span>"：后天获得的性状可遗传（错误！）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+<ol class='step-list'>
+  <li><strong>过度繁殖：</strong>生物有强大繁殖能力</li>
+
+
+
+
+  <li><strong>生存斗争：</strong>为有限资源斗争</li>
+
+
+
+
+  <li><strong>遗传变异：</strong>个体间存在可遗传变异</li>
+
+
+
+
+  <li><strong>适者生存：</strong>有利变异个体存活并繁殖→自然选择</li>
+
+
+
+
+</ol>
+
+
+
+
+<p>达尔文自然选择学说<span class="highlight">正确解释了生物进化的原因</span>，但未阐明遗传变异的本质。</p>
+
+
+
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>6.3 现代生物进化理论</summary>
+
+
+
+<div class="section-content">
+<div class="concept-card">
+
+<div class="card-title">核心概念</div>
+
+
+
+<ul>
+  <li><strong>种群：</strong>生物<span class="highlight">进化</span>的基本单位</li>
+
+
+
+
+  <li><strong>基因库：</strong>种群全部基因；<strong>基因频率：</strong>某基因占全部等位基因比率</li>
+
+
+
+
+  <li><strong>进化实质：</strong>种群<span class="highlight">基因频率的定向改变</span></li>
+
+
+
+
+  <li>原材料：<span class="highlight">突变和基因重组</span>（不定向）</li>
+
+
+
+
+  <li>方向：<span class="highlight">自然选择</span>（定向改变基因频率）</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
+<div class="concept-card">
+
+<div class="card-title">物种形成</div>
+
+
+
+<ul>
+  <li><strong>物种：</strong>能相互交配产生<span class="highlight">可育后代</span>的一群生物</li>
+
+
+
+
+  <li>地理隔离→生殖隔离→新物种</li>
+
+
+
+
+  <li><span class="highlight">隔离是物种形成的必要条件</span>；<span class="highlight">生殖隔离是新物种形成的标志</span></li>
+
+
+
+
+  <li>三环节：①突变+重组 ②自然选择 ③隔离</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+<!-- ================================================================ -->
+<!--          复习提示：请仔细阅读并理解以下内容                          -->
+<!--          本部分内容为合格考重点考查范围                             -->
+<!-- ================================================================ -->
+<!-- ---------------------------------------- -->
+
+
+<details class="section">
+<summary>6.4 协同进化与生物多样性</summary>
+
+
+
+<div class="section-content">
+<div class="concept-card">
+
+<div class="card-title">协同进化</div>
+
+
+
+<ul>
+  <li><span class="highlight">不同物种</span>之间、<span class="highlight">生物与无机环境</span>之间相互影响共同进化</li>
+
+
+
+
+  <li>实例：猎豹vs羚羊（捕食关系协同进化）；花vs传粉昆虫</li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+<div class="concept-card">
+
+<div class="card-title">生物多样性三个层次</div>
+
+
+
+<ul>
+  <li>①<span class="highlight">基因多样性</span>（遗传多样性）</li>
+
+
+
+
+  <li>②<span class="highlight">物种多样性</span></li>
+
+
+
+
+  <li>③<span class="highlight">生态系统多样性</span></li>
+
+
+
+
+</ul>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+</div>
+
+</details>
+
+<div class="concept-card" style="border:1.5px dashed #8e44ad">
+
+<div class="card-title">自查清单</div>
+
+<ul>
+
+<li>能否用自己的话复述本节核心概念？</li>
+
+
+
+
+<li>能否准确说出本节的重点实验和关键步骤？</li>
+
+
+
+
+<li>能否区分本节中的易混淆概念？</li>
+
+
+
+
+<li>能否说出本节与其他章节的知识联系？</li>
+
+
+
+</ul>
+
+
+
+<p>建议学完每节后对照此清单自检，确保真正掌握。</p>
+
+
+
+
+</div>
+
+
+
+<!-- ================================================================ -->
+<h2 class="section-title" id="experiments">实验汇总表</h2>
+
+<table class='summary-table'>
+  
+
+<tr>
+    <th>#</th>
+
+    <th>实验名称</th>
+
+    <th>章节</th>
+
+    <th>关键试剂</th>
+
+    <th>核心目的</th>
+
+    <th>关键注意</th>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td>1</td>
+
+    <td>还原糖鉴定</td>
+
+    <td>2.1</td>
+
+    <td>斐林试剂</td>
+
+    <td>鉴定还原糖</td>
+
+    <td>等量混合、水浴加热、砖红沉淀</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td>2</td>
+
+    <td>脂肪鉴定</td>
+
+    <td>2.1</td>
+
+    <td>苏丹/</td>
+
+    <td>鉴定脂肪</td>
+
+    <td>50%酒精洗浮色</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td>3</td>
+
+    <td>蛋白质鉴定</td>
+
+    <td>2.1</td>
+
+    <td>双缩脲试剂</td>
+
+    <td>鉴定肽键</td>
+
+    <td>先A后B、不加热</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td>4</td>
+
+    <td>淀粉鉴定</td>
+
+    <td>2.1</td>
+
+    <td>碘液</td>
+
+    <td>鉴定淀粉</td>
+
+    <td>碘液变蓝</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td>5</td>
+
+    <td>DNA/RNA分布</td>
+
+    <td>2.5</td>
+
+    <td>甲基绿+吡罗红</td>
+
+    <td>观察分布</td>
+
+    <td>DNA绿(核)、RNA红(质)</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td>6</td>
+
+    <td>观察叶绿体/线粒体</td>
+
+    <td>3.2</td>
+
+    <td>菠菜叶、健那绿</td>
+
+    <td>细胞器</td>
+
+    <td>健那绿活体蓝绿</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td>7</td>
+
+    <td>制备细胞膜</td>
+
+    <td>3.1</td>
+
+    <td>成熟红细胞</td>
+
+    <td>获纯膜</td>
+
+    <td>清水涨破离心</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td>8</td>
+
+    <td>质壁分离复原</td>
+
+    <td>4.1</td>
+
+    <td>洋葱、30%蔗糖</td>
+
+    <td>渗透作用</td>
+
+    <td>活细胞、浓度不宜过高</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td>9</td>
+
+    <td>酶高效性</td>
+
+    <td>5.1</td>
+
+    <td>肝脏研磨液、FeCl₃</td>
+
+    <td>比较催化效率</td>
+
+    <td>带火星卫生香</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td>10</td>
+
+    <td>温度对酶影响</td>
+
+    <td>5.1</td>
+
+    <td>淀粉酶、碘液</td>
+
+    <td>探究温度影响</td>
+
+    <td>不能用斐林（会加热）</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td>11</td>
+
+    <td>酵母菌呼吸方式</td>
+
+    <td>5.3</td>
+
+    <td>酵母菌等</td>
+
+    <td>探究呼吸产物</td>
+
+    <td>CO₂溴麝香草酚蓝；酒精重铬酸钾</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td>12</td>
+
+    <td>色素提取分离</td>
+
+    <td>5.4</td>
+
+    <td>无水乙醇、层析液</td>
+
+    <td>提取分离色素</td>
+
+    <td>CaCO₃防破坏；细线不触层析液</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td>13</td>
+
+    <td>根尖有丝分裂</td>
+
+    <td>6.1</td>
+
+    <td>解离液、龙胆紫</td>
+
+    <td>观察分裂期</td>
+
+    <td>解离漂洗染色制片；不能看连续</td>
+
+  </tr>
+
+
+</table>
+
+
+
+<!-- ================================================================ -->
+<h2 class="section-title" id="compare">核心概念对比表</h2>
+
+<table class='summary-table'>
+  
+
+<tr>
+    <th>对比主题</th>
+
+    <th>概念A</th>
+
+    <th>概念B</th>
+
+    <th>关键区分</th>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>原核vs真核</strong></td>
+
+    <td>无成形细胞核、无染色体</td>
+
+    <td>有细胞核、有染色体</td>
+
+    <td>有无核膜</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>自由水vs结合水</strong></td>
+
+    <td>自由：可流动、溶剂、运输。比值高代谢旺</td>
+
+    <td>结合：结构成分。比值高抗逆强</td>
+
+    <td>能否自由流动</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>DNA vs RNA</strong></td>
+
+    <td>DNA：脱氧核糖、A/T/C/G、双链、核内</td>
+
+    <td>RNA：核糖、A/U/C/G、单链、质中</td>
+
+    <td>五碳糖和T/U</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>自由/协助/主动</strong></td>
+
+    <td>自由：高→低、不需载体能。协助：需载体</td>
+
+    <td>主动：低→高、需载体和能量</td>
+
+    <td>是否需要ATP</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>光反应vs暗反应</strong></td>
+
+    <td>光反应：类囊体膜、需光、H₂O光解→O₂+[H]</td>
+
+    <td>暗反应：基质、不需光、CO₂固定+C₃还原</td>
+
+    <td>是否需要光</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>有氧vs无氧</strong></td>
+
+    <td>有氧：需O₂、3阶段、胞质基质+线粒体、38ATP</td>
+
+    <td>无氧：不需O₂、全胞质基质、少量ATP</td>
+
+    <td>是否需要O₂</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>有丝vs减数</strong></td>
+
+    <td>有丝：复制1分裂1→2个2N、体细胞增殖</td>
+
+    <td>减数：复制1分裂2→4个N、产生配子</td>
+
+    <td>分裂次数和结果</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>减Ⅰvs减Ⅱ</strong></td>
+
+    <td>减Ⅰ后期：<span class="highlight">同源染色体</span>分离→N</td>
+
+    <td>减Ⅱ后期：<span class="highlight">姐妹染色单体</span>分开</td>
+
+    <td>分离对象不同</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>凋亡vs坏死</strong></td>
+
+    <td>凋亡：基因控制、主动、有利</td>
+
+    <td>坏死：不利因素、被动、有害</td>
+
+    <td>是否基因控制</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>分离vs自由组合</strong></td>
+
+    <td>分离：一对等位基因、减Ⅰ后期同源分离</td>
+
+    <td>自由组合：非等位基因、减Ⅰ后期自由组合</td>
+
+    <td>研究基因对数</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>转录vs翻译</strong></td>
+
+    <td>转录：核、DNA→mRNA、核糖核苷酸、A-U等</td>
+
+    <td>翻译：核糖体、mRNA→蛋白质、氨基酸</td>
+
+    <td>场所和原料</td>
+
+  </tr>
+
+
+  
+
+<tr>
+    <td><strong>突变vs重组</strong></td>
+
+    <td>突变：基因结构变、产生新基因、DNA复制时</td>
+
+    <td>重组：基因重新组合、不产新基因、减数时</td>
+
+    <td>是否产生新基因</td>
+
+  </tr>
+
+
+</table>
+
+
+
+<!-- ================================================================ -->
+<h2 class="section-title" id="warnings">易错点汇总（18条必掌握！）</h2>
+
+<ol style='padding-left:24px;margin:16px 0'>
+<div class="warning-box">
+<strong>1. <strong>病毒不是原核也不是真核！</strong>无细胞结构，核酸+蛋白质组成，专性寄生，复制增殖非分裂。生命系统层次中无病毒位置。</strong>
+
+</div>
+
+<div class="warning-box">
+<strong>2. <strong>蓝藻是原核生物不是植物！</strong>无叶绿体但有藻蓝素+叶绿素能光合。常见：念珠藻、颤藻、发菜。</strong>
+
+</div>
+
+<div class="warning-box">
+<strong>3. <strong>自由水/结合水比值：</strong>比值高→代谢旺（萌发种子）；比值低→抗逆强（越冬植物）。晒干失自由水（不死），烘干失结合水（死亡）。</strong>
+
+</div>
+
+<div class="warning-box">
+<strong>4. <strong>蛋白质变性时肽键不断裂！</strong>高温/强酸强碱/重金属→破坏空间结构（不可逆），肽键(-CO-NH-)未断裂。变性后仍与双缩脲呈紫色。盐析可逆（空间结构不变）。</strong>
+
+</div>
+
+<div class="warning-box">
+<strong>5. <strong>ATP与ADP转化不是可逆反应！</strong>催化酶不同（水解酶vs合成酶）、场所不同、能量来源/去向不同。</strong>
+
+</div>
+
+<div class="warning-box">
+<strong>6. <strong>有氧呼吸场所不只线粒体！</strong>第一阶段在细胞质基质。CO₂产于第二阶段（线粒体基质），H₂O产于第三阶段（线粒体内膜）。</strong>
+
+</div>
+
+<div class="warning-box">
+<strong>7. <strong>光合色素分离：胡萝卜素扩散最快！</strong>从上到下：胡萝卜素(橙黄)→叶黄素(黄)→叶绿素a(蓝绿)→叶绿素b(黄绿)。</strong>
+
+</div>
+
+<div class="warning-box">
+<strong>8. <strong>光合作用O₂全部来自H₂O！</strong>光反应水光解产生O₂。产物O₂的氧都不来自CO₂（¹⁸O实验证实）。</strong>
+
+</div>
+
+<div class="warning-box">
+<strong>9. <strong>减Ⅰ后期同源染色体分离；减Ⅱ后期姐妹染色单体分离！</strong>减Ⅰ实现减半(2N→N)，减Ⅱ类似有丝。有丝后期也是姐妹染色单体分离。</strong>
+
+</div>
+
+<div class="warning-box">
+<strong>10. <strong>基因突变不一定导致性状改变！</strong>密码子简并性；隐性突变杂合子不表现；发生在非编码区。</strong>
+
+</div>
+
+<div class="warning-box">
+<strong>11. <strong>易位 ≠ 交叉互换！</strong>易位：非同源染色体间（结构变异）；交叉互换：同源染色体间（基因重组）。</strong>
+
+</div>
+
+<div class="warning-box">
+<strong>12. <strong>隔离是物种形成必要条件！</strong>仅有地理隔离不成立新物种（如东北虎华南虎）。必须生殖隔离才标志新物种。</strong>
+
+</div>
+
+<div class="warning-box">
+<strong>13. <strong>酶不能改变反应平衡点！</strong>酶只降低活化能提高速率。低温抑制可恢复；高温失活不可逆。</strong>
+
+</div>
+
+<div class="warning-box">
+<strong>14. <strong>DNA碱基种类≠核苷酸种类！</strong>DNA含4碱基→4种脱氧核苷酸。RNA含4碱基→4种核糖核苷酸。细胞中共8种核苷酸。</strong>
+
+</div>
+
+<div class="warning-box">
+<strong>15. <strong>细胞分化遗传物质不变！</strong>实质是基因选择性表达。分化后细胞含全套遗传物质。全能性：受精卵>早期胚胎>生殖细胞>体细胞。</strong>
+
+</div>
+
+<div class="warning-box">
+<strong>16. <strong>伴性遗传口诀：</strong>伴X隐：母病子必病、女病父必病（男>女）。伴X显：父病女必病、子病母必病（女>男）。伴Y：父传子，全男性。</strong>
+
+</div>
+
+<div class="warning-box">
+<strong>17. <strong>拉马克学说错误！</strong>"用进废退""获得性遗传"已被推翻。达尔文学说正确但有时代局限。</strong>
+
+</div>
+
+<div class="warning-box">
+<strong>18. <strong>进化单位是种群非个体！</strong>进化实质=种群基因频率定向改变。突变重组提供原材料（不定向），自然选择决定方向（定向），隔离导致新物种。</strong>
+
+</div>
+
+</ol>
+
+
+
+
+<!-- ==================== FOOTER ==================== -->
+<div class="footer">
+
+<p><a href="#top">返回页面顶部</a></p>
+
+
+
+
+
+<p><a href="../index.html" style="background:linear-gradient(135deg,#7d3c98,#6c3483)">返回首页</a></p>
+
+
+
+
+<p class="footer-info">高中生物合格考复习宝典 · 人教版必修一+必修二 | 12章49节 · 13个实验 · 18+易错点 · 12组概念对比</p>
+
+
+
+
+<p class="footer-info">聚焦基础概念 · 核心过程 · 典型实验 · 易错辨析 | 祝同学们合格考顺利通过！</p>
+
+
+
+
+
+</div>
+
+
+</div>
+<!-- /container -->
+
+
+<!-- ================================================================ -->
+<!-- 补充内容 Part 1 -->
+<!-- ================================================================ -->
+<!-- ============================================================ -->
+<!--  终极复习：各课核心考点100问   -->
+<!-- ============================================================ -->
+
+<div class="unit-block" id="final-qa">
+<details>
+<summary>终极复习：各课核心考点速问速答（自测版）</summary>
+<div class="unit-content">
+
+<p style="color:var(--text-secondary);margin-bottom:16px;">以下问答覆盖合格考最重要、最基础的考点。建议逐条自测，对的跳过，错的标记重点复习。</p>
+
+
+
+
+<div class="sub-title">纲要上·中国史核心问答</div>
+<ul class="content-list">
+
+<li><strong>Q：元谋人和北京人的根本区别是什么？</strong><br>A：元谋人是中国境内确认的最早古人类（约170万年前），北京人距今约70万~20万年，会使用天然火并保存火种。</li>
+
+
+
+
+<li><strong>Q：旧石器时代与新石器时代的根本区别是什么？</strong><br>A：旧石器使用打制石器，以采集渔猎为生；新石器使用磨制石器，出现原始农业和定居生活。</li>
+
+
+
+
+<li><strong>Q：新石器时代黄河流域和长江流域各有哪些代表性文化？</strong><br>A：黄河流域：仰韶文化（半坡遗址，粟作农业）、大汶口文化、龙山文化；长江流域：河姆渡文化（水稻种植）、良渚文化（玉器文明，中华五千年文明的实证）。辽河流域的红山文化也是重要文化之一。</li>
+
+
+
+
+<li><strong>Q：分封制的目的是什么？诸侯对天子有哪些义务？</strong><br>A：目的是"封建亲戚，以藩屏周"——封邦建国以保卫周王室。义务：朝贡、提供军赋、服从调遣、定期朝见。</li>
+
+
+
+
+<li><strong>Q：宗法制的核心是什么？大宗与小宗的关系如何？</strong><br>A：核心是嫡长子继承制。周天子是天下的大宗，诸子（庶子）是小宗。小宗对大宗有服从义务，都是血缘关系安排的等级序位。</li>
+
+
+
+
+<li><strong>Q：井田制中公田和私田的关系是什么？</strong><br>A："普天之下莫非王土"——土地归周天子所有（名义上的国有制）。领主将"井"字形的方块田分给农民耕种，中间为公田（农民代领主耕种），周边为私田（农民自行耕种）。</li>
+
+
+
+
+<li><strong>Q：商鞅变法的核心措施和经济政治意义是什么？</strong><br>A：核心措施——废井田开阡陌（承认土地私有）；奖励军功打破贵族特权；推行县制加强中央集权；坚持重农抑商。最根本的意义是使秦国富国强兵，为后来秦统一的胜利打下了最坚实的基础。</li>
+
+
+
+
+<li><strong>Q：儒家、道家、法家、墨家的代表人物和核心观点是什么？</strong><br>A：儒——孔孟荀，仁/礼/仁政/以德治国；道——老庄，无为而治、顺应自然；法——韩非子，以法治国、君主集权；墨——墨子，兼爱非攻/选贤任能/节俭。</li>
+
+
+
+
+<li><strong>Q：秦朝巩固统一的措施包括哪些？</strong><br>A：书同文（小篆→隶书）、车同轨（驰道）、统一度量衡、统一货币（圆形方孔半两钱）、北筑长城（防御匈奴）、焚书坑儒（思想控制）。</li>
+
+
+
+
+<li><strong>Q：秦朝郡县制与西周分封制的本质区别是什么？</strong><br>A：分封制下诸侯世袭，有土地和人民，有很大的独立性。郡县制下郡县长官由朝廷任免，不世袭，俸禄由朝廷支付——中央可以直接控制地方。</li>
+
+
+
+
+<li><strong>Q：陈胜吴广起义的历史地位？</strong><br>A："王侯将相宁有种乎？"——第一次大规模农民起义（前209年）。有力地打击了秦的统治，为后来刘邦和项羽反秦创造了条件。</li>
+
+
+
+
+<li><strong>Q：文景之治的内容和意义是什么？</strong><br>A：汉文帝和汉景帝的统治——减轻赋税（三十税一）；废除肉刑等酷刑；提倡节俭。经济恢复，国家富庶，为汉武帝的大一统提供了雄厚的物质基础。</li>
+
+
+
+
+<li><strong>Q：汉武帝加强中央集权的主要措施有哪些？</strong><br>A：政治——颁布"推恩令"（解决诸侯王国问题）、设立刺史制度（监督地方）；经济——盐铁官营、铸造五铢钱；思想——"罢黜百家，独尊儒术"；军事——北击匈奴（卫青、霍去病）；对外——张骞通西域、开辟丝绸之路。</li>
+
+
+
+
+<li><strong>Q：丝绸之路的路线是什么？有什么作用？</strong><br>A：路线：长安→河西走廊→西域→中亚→西亚→大秦（罗马帝国）。作用：古代东西方之间经济文化交流的主要通道——中国输出丝绸、冶铁技术等，从西方传入葡萄、胡桃、苜蓿、香料、玻璃等。</li>
+
+
+
+
+<li><strong>Q：为什么东汉后期会出现外戚宦官交替专权的局面？</strong><br>A：东汉中后期皇帝多幼年即位，由皇太后和外戚把持朝政。皇帝成年后依靠心腹宦官夺回权力，宦官得势。下一任皇帝幼年即位又重复该模式，形成恶性循环。</li>
+
+
+
+
+<li><strong>Q：北魏孝文帝改革的措施和意义是什么？</strong><br>A：措施——494年迁都洛阳；穿汉服、说汉语、改汉姓（拓跋改元）、与汉通婚。意义——极大地促进了北方的民族大交融，加速了鲜卑族的封建化进程，为后来隋唐的大统制创造了条件。</li>
+
+
+
+
+<li><strong>Q：隋朝对中国历史的重大贡献有哪些？</strong><br>A：①589年统一南北，结束了四百年的分裂时期。②开凿了大运河——对沟通南北经济起到不可替代的作用。③创立了科举制。隋朝对中国历史的贡献远超其短暂的统治时间。</li>
+
+
+
+
+<li><strong>Q：科举制是哪朝创立的？有哪些优越性？</strong><br>A：隋朝创立（隋炀帝时设进士科为正式设立的标志），唐代完善和推广。优越性：打破门阀垄断；公平竞争、选拔人才；促进社会流动；提高行政效率；巩固中央集权。</li>
+
+
+
+
+<li><strong>Q：三省六部制的具体运作如何？为什么被后来朝代沿袭？</strong><br>A：中书省草拟诏令→门下省审核→尚书省执行（吏、户、礼、兵、刑、工六部）。三省相互作用、互相制衡。被沿袭的原因：分工明确→高效率；相权分割→皇权加强；官僚化→国家管理制度走向成熟。</li>
+
+
+
+
+<li><strong>Q：安史之乱是怎样的重大事件？为什么说它是唐朝的转折点？</strong><br>A：755~763年安禄山和史思明叛乱。原因：节度使权力膨胀。战后唐朝没能收复各藩镇，形成藩镇割据的局面。国力也从盛世的巅峰跌入衰败，此后再未恢复。</li>
+
+
+
+
+<li><strong>Q：唐诗繁荣的表现是什么？诗仙诗圣是谁？</strong><br>A：唐诗是中国诗歌的高峰（现存近五万首，诗人两千余人）。李白——"诗仙"，浪漫主义诗人；杜甫——"诗圣"，现实主义诗人（沉郁顿挫）。其他代表有白居易、王维、孟浩然等。</li>
+
+
+
+
+<li><strong>Q：北宋"重文轻武"政策的内涵和后果是什么？</strong><br>A：内涵——以文官管理政务，压制武将权力；科举设高名额，大量录用文人；"以文抑武"是基本国策。后果——积极：巩固统治、消灭内乱因素；消极："三冗"问题（冗官、冗兵、冗费），军队战斗力弱。</li>
+
+
+
+
+<li><strong>Q：交子是什么？有什么历史意义？</strong><br>A：北宋时四川地区出现的世界最早的纸币。纸币代替硬币便于流通和贸易——是货币发展史上的革命性事件。</li>
+
+
+
+
+<li><strong>Q：经济重心南移是什么时候完成的？证据是什么？</strong><br>A：南宋时最终完成。证据——"苏湖熟，天下足"（苏州、湖州粮食产量全国首位）；"国家根本，仰给东南"（赋税主力来自南方）。</li>
+
+
+
+
+<li><strong>Q：行省制度是什么？意义是什么？</strong><br>A：元朝在全国设行中书省（行省）作为地方最高行政机构，下辖路、府、州、县。这是中国省制的开端，一直延续到今天。</li>
+
+
+
+
+<li><strong>Q：宣政院和澎湖巡检司各自是管什么的？说明什么问题？</strong><br>A：宣政院管理西藏；澎湖巡检司管辖台湾地区。这说明元朝时期中央政府已对西藏和台湾地区实施有效的行政管理。</li>
+
+
+
+
+<li><strong>Q：程朱理学的核心人物和核心观点是什么？</strong><br>A：北宋二程（程颢、程颐）创立，南宋朱熹集大成。核心——"理"是宇宙万物的本源（客观唯心主义）；"存天理，灭人欲"；"格物致知"（通过探究事物道理获得知识）。朱熹《四书章句集注》成为科举教材。</li>
+
+
+
+
+<li><strong>Q：四大发明及其在世界范围内的传播影响是什么？</strong><br>A：造纸术（汉代出现，东汉蔡伦改进）→ 文化传播；印刷术（隋唐雕版→北宋毕昇活字）→ 知识扩散；指南针（战国"司南"→北宋用于航海）→ 大航海的技术条件之一；火药（唐代记载，唐末用于军事）→ 改变战争方式。</li>
+
+
+
+
+<li><strong>Q：明朝为什么废除丞相制度？有什么影响？</strong><br>A：朱元璋想独揽大权，利用"胡惟庸案"（1380年）为由废除丞相，从此秦以来1600多年的丞相制度终结。影响——君主专制极大增强，皇帝直接管理六部，政事更加繁重（于是明朝后来出现内阁）。</li>
+
+
+
+
+<li><strong>Q：明朝内阁和清朝军机处的异同是什么？</strong><br>A：同——二者都不是法定的中央一级行政机构，而是皇帝的咨询和办事机构。不同——明朝内阁具有"票拟权"（草拟诏令），有一定独立性；清朝军机处是"跪受笔录"，完全是皇帝的附庸。军机处标志着君主专制的顶峰。</li>
+
+
+
+
+<li><strong>Q：郑和下西洋的目的是什么？为什么没有像西方那样走向海洋扩张？</strong><br>A：目的——宣扬国威（政治动机），进行朝贡贸易。未持续的原因——开支巨大利不抵费；明朝国力下降；实行海禁政策。根本原因——中国是小农经济，不像欧洲那样有扩张的内在市场动力。</li>
+
+
+
+
+<li><strong>Q：资本主义萌芽在中国为什么发展不起来？</strong><br>A：明清时期江南地区纺织业中出现"机户出资、机工出力"的雇佣关系（资本主义萌牙）。发展不起来的原因——①自给自足的小农经济和重农抑商政策的束缚；②封建政府的重税和压制；③闭关锁国阻碍国内外市场的扩大；④缺少充足的资本积累。</li>
+
+
+
+
+<li><strong>Q：闭关锁国政策的含义和演变过程是什么？</strong><br>A：含义——严格限制对外贸易（不是完全隔绝）。演变——清初海禁→康熙年间放宽但仍有限制→乾隆时期（1757年）规定仅广州一口对欧通商→越来越严格。后果——使中国与世界逐渐隔绝，落后于世界发展潮流。</li>
+
+
+
+
+<li><strong>Q："半殖民地半封建社会"是什么意思？</strong><br>A："半殖民地"——中国在形式上是一个独立的国家，但实际上在政治、经济、军事方面受帝国主义控制；"半封建"——封建经济开始解体，资本主义经济有了初步发展，但封建剥削制度和专制统治仍占主导地位。这个性质决定了中国革命的对象是帝国主义和封建主义。</li>
+
+
+
+
+<li><strong>Q：《南京条约》的具体内容和对中国的影响是什么？</strong><br>A：内容——割香港岛给英国，赔款两千一百万银元，开放广州、厦门、福州、宁波、上海五个通商口岸，协定关税。影响——中国开始沦为半殖民地半封建社会，中国近代史由此开始。</li>
+
+
+
+
+<li><strong>Q：太平天国两个重要文件各有什么特点？</strong><br>A：《天朝田亩制度》——纲领性文件，主张彻底废除封建土地所有制，具有空想性和绝对平均主义色彩。《资政新篇》——洪仁玕提出，第一次提出系统的发展资本主义的方案，但未能付诸实施。</li>
+
+
+
+
+<li><strong>Q：洋务运动的口号和主要活动是什么？为什么失败？</strong><br>A：口号——前期"自强"（军事），后期"求富"（民用）。主要活动——创办军事和民用工业，建立新式海军和海防，办新式学堂、派遣留学生。失败标志——甲午战争中北洋水师覆灭。失败原因——企图在不改变封建制度的条件下仅靠引进西方技术来实现富国强兵，本末倒置注定失败。</li>
+
+
+
+
+<li><strong>Q：戊戌变法的具体内容和失败原因是什么？</strong><br>A：内容——①政治上裁撤冗官、允许官民上书言事；②经济上设农工商总局奖励实业；③文化上废八股、设京师大学堂；④军事上训练新军。失败原因——维新派力量弱小，没有群众基础，依靠没有实权的皇帝，遭慈禧太后和顽固派反扑。根本原因是资产阶级的软弱妥协性。</li>
+
+
+
+
+<li><strong>Q：辛亥革命的历史意义和局限性是什么？</strong><br>A：意义——推翻了清王朝统治，结束了中国延续两千多年的封建君主专制制度（帝制），建立了亚洲第一个民主共和国，民主共和观念深入人心。局限性——没有完成反帝反封建的革命任务，中国的半殖民地半封建社会性质没有改变，革命果实被袁世凯窃取。根本原因——资产阶级的软弱性和妥协性。</li>
+
+
+
+
+<li><strong>Q：新文化运动的代表人物、旗帜和局限是什么？</strong><br>A：代表人物——陈独秀、蔡元培、李大钊、胡适、鲁迅。旗帜——"民主"与"科学"（"德先生"与"赛先生"）。局限——对东西方文化存在绝对否取绝对肯定的倾向。</li>
+
+
+
+
+<li><strong>Q：五四运动为什么是新民主主义革命的开端？</strong><br>A：因为在五四运动中，中国工人阶级第一次以独立的政治力量登上了历史舞台，发挥了主力军作用。工人阶级领导才是区分新旧民主革命的根本标准。</li>
+
+
+
+
+<li><strong>Q：八七会议的重要内容是什么？</strong><br>A：①清算陈独秀右倾机会主义错误；②确定实行土地革命和武装反抗国民党反动统治的总方针；③主张发动秋收起义；④毛泽东提出"枪杆子里出政权"的著名论断。</li>
+
+
+
+
+<li><strong>Q："井冈山道路"的核心含义是什么？</strong><br>A：在党的领导下，以武装斗争为主要形式，以土地革命为中心内容，以农村革命根据地为基本依托——"工农武装割据"。本质就是"农村包围城市，武装夺取政权"。</li>
+
+
+
+
+<li><strong>Q：遵义会议为什么被誉为"三个挽救"？</strong><br>A：1935年1月遵义会议——在极其危险的关头，纠正了"左"倾军事错误，重新确立了毛泽东在军事指挥中的领导地位。遵义会议挽救了党、挽救了红军、挽救了中国革命——是中共历史上生死攸关的转折点。</li>
+
+
+
+
+<li><strong>Q：西安事变为什么是扭转时局的关键？</strong><br>A：①西安事变在中共的斡旋下和平解决，迫使蒋介石答应了"停止内战，联共抗日"的主张。②此事促成了国共第二次合作的初步形成，是中国从内战走向全面抗战的历史转折。</li>
+
+
+
+
+<li><strong>Q：台儿庄战役、平型关大捷、百团大战各是什么？</strong><br>A：台儿庄战役——正面战场抗战以来最大胜利（李宗仁指挥）；平型关大捷——八路军出师抗日后第一个大捷（八路军115师）；百团大战——敌后战场主动出击的最大规模战役（彭德怀指挥）。</li>
+
+
+
+
+<li><strong>Q：中共七大（1945年）的主要内容是什么？</strong><br>A：①通过新党章确立毛泽东思想为党的指导思想；②毛泽东作《论联合政府》的政治报告；③确定"放手发动群众，壮大人民力量，在我党的领导下打败日本侵略者，解放全国人民，建立一个新民主主义的中国"的政治路线。</li>
+
+
+
+
+<li><strong>Q：重庆谈判的内容和结果是什么？</strong><br>A：1945年8~10月毛泽东亲赴重庆谈判。签订了《双十协定》（《政府与中共代表会谈纪要》）——同意以和平、民主、团结、统一为基础，长期合作制止内战。后来蒋介石撕毁协定发动内战。</li>
+
+
+
+
+<li><strong>Q：三大战役指的是哪三个？各自解放了哪些区域？</strong><br>A：辽沈战役（东北全境解放）、淮海战役（江北的华东和中原地区）、平津战役（华北全境解放，北平获和平解放）。三大战役共歼灭150多万国民党军队。</li>
+
+
+
+
+<li><strong>Q：新中国成立的重大意义是什么？</strong><br>A：结束了半殖民地半封建社会的历史，中国人民"站起来"了。推翻了压在人民头上的三座大山，建立了独立自主的国家。新民主主义革命取得基本胜利。</li>
+
+
+
+
+<li><strong>Q：三大改造后中国社会的性质发生了什么改变？</strong><br>A：到1956年底三大改造基本完成。实现了生产资料私有制向公有制的转变。中国从新民主主义社会进入社会主义初级阶段，社会主义制度在中国基本建立起来了。</li>
+
+
+
+
+<li><strong>Q：十一届三中全会为什么被称为"伟大的转折"？</strong><br>A：①停止"以阶级斗争为纲"，把工作重心转移到经济建设——1978年；②实行改革开放；③形成了以邓小平为核心的第二代中央领导集体。从此中国走上现代化建设的正确轨道。</li>
+
+
+
+
+<li><strong>Q：经济特区设立的时间和名称是什么？有什么作用？</strong><br>A：1980年国家设立深圳、珠海、汕头、厦门四个经济特区，1988年增设海南经济特区。深圳被称作"一夜崛起的城市"。特区在引进外资、先进技术和现代化管理经验方面发挥了示范和窗口作用。</li>
+
+
+
+</ul>
+
+
+
+<div class="sub-title">纲要下·世界史核心问答</div>
+<ul class="content-list">
+
+<li><strong>Q：四大文明古国所在地的河流是什么？</strong><br>A：古埃及——尼罗河；古巴比伦——幼发拉底河与底格里斯河；古印度——印度河（及后来的恒河）；中国——黄河、长江。早期文明都发生在条件优越的大河流域。</li>
+
+
+
+
+<li><strong>Q：雅典民主政治的主要机构有哪些？有什么局限？</strong><br>A：主要机构——公民大会（最高权力机关）、五百人议事会（行政机关）、陪审法庭（司法机关）。局限——成年男性公民（不包括外来人口、妇女和人数众多的奴隶）才享有民主权利。它是少数人对多数人进行统治的民主。</li>
+
+
+
+
+<li><strong>Q：中世纪西欧的封君封臣制度和庄园制度各是什么？</strong><br>A：封君封臣制度——以土地分封为基础的上下级关系（"我的附庸的附庸不是我的附庸"）；庄园制度——封建主管理的自给自足的经济组织（农奴在领主的自营地和自己的份地上劳作）。</li>
+
+
+
+
+<li><strong>Q：文艺复兴的核心思想是什么？为什么最先出现在意大利？</strong><br>A：核心思想——"人文主义"（以人为中心，反对以神为中心）。最先在意大利出现的原因——意大利最早出现资本主义萌芽；留存了大量古希腊罗马文化遗产。</li>
+
+
+
+
+<li><strong>Q：新航路开辟的四大航海家的路线分别是什么？</strong><br>A：迪亚士（葡萄牙）——非洲好望角（1488）；哥伦布（意大利人，西班牙支持）——横跨大西洋到达美洲（1492）；达·伽马（葡萄牙）——绕好望角到达印度（1498）；麦哲伦（葡萄牙人，西班牙支持）——环球航行（1519~1522）。</li>
+
+
+
+
+<li><strong>Q："商业革命"和"价格革命"各指什么？</strong><br>A：商业革命——贸易范围扩大、商品种类增多、贸易中心从地中海转移到大西洋沿岸。价格革命——美洲金银大量流入欧洲，造成货币贬值物价上涨，资产阶级经济实力增强而部分地主阶级衰退。</li>
+
+
+
+
+<li><strong>Q：马丁·路德宗教改革的核心主张是什么？</strong><br>A："因信称义"——一个人只要信仰上帝就能得到救赎，而用不着罗马教廷和神职人员作为与上帝之间的中介。这从根本上否定了罗马教皇的权威。</li>
+
+
+
+
+<li><strong>Q：英、美、法资产阶级革命中最重要的法律文件是什么？</strong><br>A：英国——《权利法案》（1689年），确立君主立宪；美国——《独立宣言》（1776年）宣布独立，1787年宪法确立三权分立的共和制；法国——《人权宣言》（1789年），拿破仑颁布《拿破仑法典》/《法国民法典》巩固革命成果。</li>
+
+
+
+
+<li><strong>Q：第一次工业革命的核心技术是什么？第二次工业革命的核心技术是什么？</strong><br>A：第一次——瓦特改良蒸汽机，人类进入"蒸汽时代"；第二次——电力的广泛应用（法拉第电磁感应、西门子发电机、爱迪生电灯等），人类进入"电气时代"。</li>
+
+
+
+
+<li><strong>Q：《共产党宣言》的核心内容是什么？</strong><br>A：①阶级斗争推动历史发展的规律；②资本主义必然灭亡共产主义必然胜利；③共产党的使命是推翻资产阶级统治建立无产阶级专政。"全世界无产者，联合起来！"——1848年发表标志着马克思主义的诞生。</li>
+
+
+
+
+<li><strong>Q：第一次世界大战的导火线是什么？最惨烈的战役是什么？</strong><br>A：导火线——1914年的萨拉热窝事件（奥匈帝国皇储被刺杀）。最惨烈的战役——凡尔登战役（1916年，凡尔登"绞肉机"），此役后德国由攻转守，奠定宏观战略转折。</li>
+
+
+
+
+<li><strong>Q：俄国十月革命的重大历史意义是什么？</strong><br>A：建立了世界上第一个社会主义国家；开辟了人类历史新纪元；大大鼓舞了亚非拉民族解放运动；社会主义由理想迈向现实。</li>
+
+
+
+
+<li><strong>Q：1929~1933年经济危机中美国罗斯福采取了什么应对措施？</strong><br>A：实行"罗斯福新政"——政府大规模干预经济（整顿银行、调整产业保护农民、举办公共工程以工代赈、建立社会保障）。开创了国家干预经济的新模式（区别于自由放任主义）。</li>
+
+
+
+
+<li><strong>Q：第二次世界大战的转折点是什么？</strong><br>A：斯大林格勒战役（1942年~1943年）是欧洲战场也是全二战最大的转折点。中途岛海战（1942年）是太平洋战场的转折点。阿拉曼战役（1942年）是北非战场的转折点。</li>
+
+
+
+
+<li><strong>Q：冷战两大阵营的主要组织有什么？</strong><br>A：美国阵营——北约（1949年成立）、马歇尔计划（经济）、杜鲁门主义（思想）。苏联阵营——华约（1955年成立，标志着两极格局正式形成）、共产党情报局、经互会。</li>
+
+
+
+
+<li><strong>Q：世界经济全球化趋势是什么时候开始的？三个重要加速期是什么？</strong><br>A：全球化的开始——新航路开辟（15~16世纪）使世界开始连成一个整体。三个加速期——①新航路开辟（世界市场开始形成与第一次全球化雏形）；②工业革命（第一次和第二次—一使世界市场最终确立）；③二战后特别是冷战结束（第三次科技革命→信息时代→全球化进入高速发展期）。</li>
+
+
+
+
+<li><strong>Q：东欧剧变和苏联解体的标志是什么？对世界格局有多大影响？</strong><br>A：东欧剧变——1989~1991年东欧社会主义各国共产党政权倒地。苏联解体——1991年12月正式解体。冷战随之结束，两极格局终结，此后世界走向多极化趋势。</li>
+
+
+
+</ul>
+
+
+
+
+</div>
+</details>
+
+</div>
+
+
+
+<!-- ================================================================ -->
+<!-- 补充内容 Part 2 -->
+<!-- ================================================================ -->
+<!-- ============================================================ -->
+<!--  各朝代重要人物速查表   -->
+<!-- ============================================================ -->
+
+<div class="unit-block">
+<details>
+<summary>专题补充：各朝代关键人物与事件对照速查表</summary>
+<div class="unit-content">
+
+<div class="sub-title">中国史重要人物</div>
+<table class="compare-table">
+
+<tr><th>姓名</th><th>朝代/时期</th><th>主要事迹/贡献</th><th>需记住的关键词</th></tr>
+
+
+<tr><td>禹</td><td>夏（约前2070）</td><td>建立夏朝。"大禹治水"传说。</td><td>"公天下"→"家天下"的开始</td></tr>
+
+
+<tr><td>周公旦</td><td>西周</td><td>辅佐成王，确立礼乐制度，完善分封制和宗法制</td><td>周公制礼作乐</td></tr>
+
+
+<tr><td>孔子</td><td>春秋（前551~前479）</td><td>儒家创始人。提倡"仁""礼"。教育思想（有教无类、因材施教）。</td><td>"仁者爱人""克己复礼"</td></tr>
+
+
+<tr><td>商鞅</td><td>战国（秦）</td><td>前356年始在秦孝公支持下推行变法</td><td>废井田、奖军功、行县制</td></tr>
+
+
+<tr><td>秦始皇嬴政</td><td>秦（前221~前210）</td><td>统一六国，建立中央集权制度。实行郡县制。统一文字度量衡。</td><td>"千古一帝"，焚书坑儒</td></tr>
+
+
+<tr><td>董仲舒</td><td>西汉</td><td>提出"罢黜百家，独尊儒术"，为汉武帝采纳</td><td>儒学成为正统思想</td></tr>
+
+
+<tr><td>张骞</td><td>西汉</td><td>前138年和前119年两次出使西域，"凿空"西域</td><td>"丝绸之路"的开辟者</td></tr>
+
+
+<tr><td>刘备/诸葛亮</td><td>三国（蜀汉）</td><td>三顾茅庐、隆中对、白帝托孤。诸葛亮治蜀、北伐。</td><td>桃园三结义、鞠躬尽瘁死而后已</td></tr>
+
+
+<tr><td>北魏孝文帝拓跋宏</td><td>南北朝</td><td>494年迁都洛阳，推行全面汉化政策</td><td>北方民族大交融的推动者</td></tr>
+
+
+<tr><td>隋炀帝杨广</td><td>隋</td><td>开凿大运河，创立进士科（科举制创立的标志）</td><td>功过参半的皇帝</td></tr>
+
+
+<tr><td>唐太宗李世民</td><td>唐</td><td>玄武门之变夺取皇位。"贞观之治"。善用贤臣魏征、房杜。</td><td>贞观之治、"天可汗"</td></tr>
+
+
+<tr><td>玄奘</td><td>唐</td><td>前往天竺取经，著《大唐西域记》。历时17年。</td><td>大唐西域记、西游记人物原型</td></tr>
+
+
+<tr><td>鉴真</td><td>唐</td><td>六次东渡日本传播佛教和唐代文化</td><td>中日文化交流的杰出使者</td></tr>
+
+
+<tr><td>王安石</td><td>北宋</td><td>1069~1076年间主持变法（青苗法/募役法/农田水利法/保甲法等）</td><td>中国十一世纪的伟大改革家</td></tr>
+
+
+<tr><td>岳飞</td><td>南宋</td><td>抗金名将，"岳家军"。被秦桧以"莫须有"之罪杀害。</td><td>"精忠报国"，莫须有</td></tr>
+
+
+<tr><td>成吉思汗铁木真</td><td>元</td><td>1206年统一蒙古各部，被尊为成吉思汗。建立蒙古政权。</td><td>征服欧亚大陆的大帝国</td></tr>
+
+
+<tr><td>忽必烈</td><td>元</td><td>1271年改国号为"元"，1279年统一全中国。推行行省制。</td><td>行省制度的确立者</td></tr>
+
+
+<tr><td>朱元璋</td><td>明</td><td>1368年建明，废除丞相六部直接对皇帝负责。特务机构锦衣卫。</td><td>废丞相，皇权加强</td></tr>
+
+
+<tr><td>郑和</td><td>明</td><td>1405~1433年七下西洋。最远到达非洲东海岸和红海沿岸。</td><td>世界航海史壮举</td></tr>
+
+
+<tr><td>戚继光</td><td>明</td><td>组建"戚家军"抗倭，基本平息了倭患</td><td>民族英雄</td></tr>
+
+
+<tr><td>康熙、雍正、乾隆</td><td>清</td><td>康乾盛世（完整版图奠定、经济发展、人口增长）。雍正设军机处。</td><td>"康乾盛世"，同时期西方正在进行工业革命</td></tr>
+
+
+<tr><td>林则徐</td><td>清</td><td>1839年虎门销烟。"苟利国家生死以，岂因祸福避趋之。"</td><td>近代中国"睁眼看世界"第一人</td></tr>
+
+
+<tr><td>洪秀全</td><td>清</td><td>1851年金田村起义，建立太平天国</td><td>《天朝田亩制度》</td></tr>
+
+
+<tr><td>曾国藩/李鸿章/左宗棠/张之洞</td><td>清</td><td>洋务派代表人物。自强求富。创建近代企业和军队。</td><td>洋务运动关键人物</td></tr>
+
+
+<tr><td>康有为/梁启超</td><td>清</td><td>维新变法/戊戌变法。主张实行"君主立宪"</td><td>百日维新的推动者</td></tr>
+
+
+<tr><td>孙中山（孙文）</td><td>清末~民初</td><td>提出三民主义。辛亥革命领导，中华民国临时大总统。国民党创始人。</td><td>"国父"，革命先行者</td></tr>
+
+
+<tr><td>陈独秀</td><td>民初</td><td>1915年创《新青年》杂志，新文化运动的发起者和领导者。中共首任中央局书记。</td><td>"新青年"的旗帜</td></tr>
+
+
+<tr><td>李大钊</td><td>民初</td><td>最早在中国举起马克思主义旗帜（《我的马克思主义观》等），中共创始人之一。</td><td>中国马克思主义先驱</td></tr>
+
+
+<tr><td>胡适</td><td>民初</td><td>提倡白话文（《文学改良刍议》），新文化运动的重要人物</td><td>白话文运动的倡导者</td></tr>
+
+
+<tr><td>鲁迅</td><td>民初</td><td>《狂人日记》揭露封建礼教（中国近代第一篇白话文小说）</td><td>"横眉冷对千夫指，俯首甘为孺子牛"</td></tr>
+
+
+<tr><td>毛泽东</td><td>近现代</td><td>井冈山时期的工农武装割据，长征，遵义会议，抗战、解放战争指导，新中国成立。毛泽东思想。</td><td>中华人民共和国的缔造者</td></tr>
+
+
+<tr><td>周恩来</td><td>近现代</td><td>南昌起义、和平解决西安事变、长期外交和经济领导</td><td>人民的好总理</td></tr>
+
+
+<tr><td>邓小平</td><td>当代</td><td>改革开放的总设计师。十一届三中全会与改革开放。</td><td>"发展是硬道理"</td></tr>
+
+</table>
+
+<div class="sub-title">世界史重要人物</div>
+<table class="compare-table">
+
+<tr><th>姓名</th><th>国籍/地区</th><th>时期</th><th>主要事迹/贡献</th></tr>
+
+
+<tr><td>苏格拉底</td><td>古希腊（雅典）</td><td>前470~前399</td><td>"认识你自己"。诘问式教学法。受审饮鸩而死。</td></tr>
+
+
+<tr><td>柏拉图</td><td>古希腊（雅典）</td><td>前427~前347</td><td>苏格拉底的学生，《理想国》。</td></tr>
+
+
+<tr><td>亚里士多德</td><td>古希腊（雅典到马其顿）</td><td>前384~前322</td><td>百科全书式的大学者。亚历山大大帝的老师。</td></tr>
+
+
+<tr><td>亚历山大大帝</td><td>马其顿（希腊化）</td><td>前356~前323</td><td>亚历山大帝国的建立者。传播希腊文化到亚非。</td></tr>
+
+
+<tr><td>但丁</td><td>意大利</td><td>13世纪末~14世纪初</td><td>文艺复兴先驱，《神曲》。"中世纪的最后一位诗人，新时代的第一位诗人"。</td></tr>
+
+
+<tr><td>达·芬奇</td><td>意大利</td><td>1452~1519</td><td>文艺复兴时期伟大艺术家和科学家。《蒙娜丽莎》《最后的晚餐》。</td></tr>
+
+
+<tr><td>莎士比亚</td><td>英国</td><td>1564~1616</td><td>文艺复兴文学巨匠。写了《哈姆雷特》等大量著名戏剧。</td></tr>
+
+
+<tr><td>马丁·路德</td><td>德意志</td><td>1483~1546</td><td>1517年发表《九十五条论纲》，发起宗教改革。"因信称义"。</td></tr>
+
+
+<tr><td>哥白尼</td><td>波兰</td><td>1473~1543</td><td>提出"日心说"。“科学革命”开端。</td></tr>
+
+
+<tr><td>伽利略</td><td>意大利</td><td>1564~1642</td><td>用望远镜观测天体证实日心说。被宗教法庭审判。</td></tr>
+
+
+<tr><td>牛顿</td><td>英国</td><td>1643~1727</td><td>万有引力定律和运动三定律。力学体系的创立者。</td></tr>
+
+
+<tr><td>伏尔泰</td><td>法国</td><td>1694~1778</td><td>启蒙运动旗手。倡导君主立宪。</td></tr>
+
+
+<tr><td>孟德斯鸠</td><td>法国</td><td>1689~1755</td><td>提出立法、行政、司法“三权分立”学说。</td></tr>
+
+
+<tr><td>卢梭</td><td>法国</td><td>1712~1778</td><td>"主权在民"。社会契约论。</td></tr>
+
+
+<tr><td>华盛顿</td><td>美国</td><td>1732~1799</td><td>北美独立战争领导人，美国首任总统。制宪会议主持。</td></tr>
+
+
+<tr><td>杰斐逊</td><td>美国</td><td>1743~1826</td><td>《独立宣言》起草人。</td></tr>
+
+
+<tr><td>罗伯斯庇尔</td><td>法国</td><td>1758~1794</td><td>雅各宾派领袖。恐怖统治。热月政变被杀。</td></tr>
+
+
+<tr><td>拿破仑</td><td>法国</td><td>1769~1821</td><td>法兰西第一帝国皇帝。《拿破仑法典》。滑铁卢兵败。</td></tr>
+
+
+<tr><td>马克思/恩格斯</td><td>德国/德国</td><td>19世纪</td><td>《共产党宣言》。马克思主义创立者。</td></tr>
+
+
+<tr><td>林肯</td><td>美国</td><td>1809~1865</td><td>美国第16任总统。领导南北战争，发布《解放宣言》，废除奴隶制。被刺杀。</td></tr>
+
+
+<tr><td>列宁</td><td>俄国</td><td>1870~1924</td><td>十月革命领导。苏联的创建者。新经济政策推行者。</td></tr>
+
+
+<tr><td>斯大林</td><td>苏联</td><td>1878~1953</td><td>斯大林模式形成。二战中苏联卫国战争最高领袖。</td></tr>
+
+
+<tr><td>罗斯福</td><td>美国</td><td>1882~1945</td><td>1929~33年经济危机后推行"罗斯福新政"。</td></tr>
+
+
+<tr><td>甘地</td><td>印度</td><td>1869~1948</td><td>非暴力不合作运动领袖。印度独立运动的精神领袖。</td></tr>
+
+
+<tr><td>曼德拉</td><td>南非</td><td>1918~2013</td><td>反种族隔离斗士。南非第一位黑人总统（1994年）。</td></tr>
+
+</table>
+
+
+</div>
+</details>
+
+</div>
+
+
+<!-- ================================================================ -->
+<!-- 补充内容 Part 3 -->
+<!-- ================================================================ -->
+<!-- ============================================================ -->
+<!--  世界史科技文化专题    -->
+<!-- ============================================================ -->
+
+<div class="unit-block">
+<details>
+<summary>专题补充：古今中外科技与文化影响对比</summary>
+<div class="unit-content">
+
+<div class="sub-title">一、中外文字发展</div>
+<table class="compare-table">
+
+<tr><th>文明</th><th>文字</th><th>年代</th><th>载体</th><th>特点</th></tr>
+
+
+<tr><td>古埃及</td><td>象形文字（圣书体）</td><td>约前3000年</td><td>石器、纸草</td><td>表意兼表音，商博良于1822年识读</td></tr>
+
+
+<tr><td>古巴比伦</td><td>楔形文字</td><td>约前3500年</td><td>泥板（芦苇杆压刻）</td><td>世界上最古老文字之一，笔画呈楔形</td></tr>
+
+
+<tr><td>古印度</td><td>印章文字</td><td>前2500年左右</td><td>印章</td><td>至今未完全识读</td></tr>
+
+
+<tr><td>中国</td><td>甲骨文</td><td>商（前1600~1046）</td><td>龟甲和兽骨</td><td>已知中国最早的成熟文字系统</td></tr>
+
+
+<tr><td>腓尼基</td><td>腓尼基字母</td><td>前12世纪左右</td><td>—</td><td>希腊字母和拉丁字母的源头</td></tr>
+
+</table>
+
+<div class="sub-title">二、世界重要理论与学说</div>
+<ul class="content-list">
+
+<li><strong>地圆说</strong>——古希腊学者如亚里斯多德等已有推断，随后托勒密进一步发展。大航海时代（15世纪末）被麦哲伦环球航行所证实。</li>
+
+
+
+
+<li><strong>日心说</strong>——哥白尼（波兰，1543年《天体运行论》发表）提出。否定了教会支持的托勒密"地心说"，被称为"科学革命的开端"。</li>
+
+
+
+
+<li><strong>万有引力定律</strong>——牛顿（英国）于1687年《自然哲学的数学原理》中提出。为经典力学奠定了基础。"自然和自然法则隐藏在黑暗中——神说要有牛顿，光照就来了"。</li>
+
+
+
+
+<li><strong>进化论</strong>——达尔文（英国）于1859年《物种起源》提出。"物竞天择，适者生存"（赫胥黎后来概括并传入中国，由严复翻译的《天演论》传播）。</li>
+
+
+
+
+<li><strong>相对论</strong>——爱因斯坦（德国→美国）于1905年（狭义）和1915年（广义）提出。颠覆了牛顿力学的绝对时空观。</li>
+
+
+
+
+<li><strong>马克思主义</strong>——马克思和恩格斯。科学社会主义理论。1848年《共产党宣言》标志着科学社会主义的诞生。</li>
+
+
+
+
+<li><strong>凯恩斯主义</strong>——凯恩斯（英国）。强调政府在经济危机时通过扩大财政支出来干预和调节经济，以创造有效需求来克服危机。影响了罗斯福新政和战后资本主义国家的经济政策。</li>
+
+
+
+</ul>
+
+
+
+<div class="sub-title">三、文艺复兴各时期代表性艺术家与科学家</div>
+<ul class="content-list">
+
+<li><strong>早期（14世纪）：</strong>但丁（《神曲》）、彼特拉克（"人文主义之父"）、薄伽丘（《十日谈》）。文学领域开辟先声。</li>
+
+
+
+
+<li><strong>盛期（15世纪末~16世纪初，"文艺复兴三杰"）：</strong>达·芬奇（全能艺术家和科学家）、米开朗基罗（雕刻和绘画，西斯廷教堂天顶画《创世纪》、雕塑《大卫》）、拉斐尔（圣母像）。意大利艺术达到顶峰。</li>
+
+
+
+
+<li><strong>北方文艺复兴（15~16世纪，德意志、低地国家）：</strong>扬·凡·艾克（油画技术改进）、丢勒（德国，版画和水彩画大师）、霍尔拜因（肖像画）。</li>
+
+
+
+
+<li><strong>英国（16~17世纪）：</strong>莎士比亚（戏剧文学的巅峰）。</li>
+
+
+
+
+<li><strong>文艺复兴中的科学家：</strong>哥白尼、伽利略（望远镜天文观测）、维萨留斯（近代人体解剖学奠基人）。文艺复兴时期科学开始摆脱神学羁绊，走上面向自然的独立发展道路。</li>
+
+
+
+</ul>
+
+
+
+<div class="sub-title">四、启蒙运动的三个发展阶段</div>
+<ul class="content-list">
+
+<li><strong>早期（英国17世纪）：</strong>霍布斯（《利维坦》主张社会契约和强大政府）、洛克（《政府论》主张天赋人权、三权分立雏形——立法权、行政权、对外权）。为启蒙运动做了理论准备。</li>
+
+
+
+
+<li><strong>鼎盛期（法国18世纪中期）：</strong>伏尔泰（批判封建专制和教会、倡导开明专制）、孟德斯鸠（三权分立，权力制衡）、卢梭（社会契约论、主权在民）。《百科全书》（狄德罗主编）宣扬科学和理性。</li>
+
+
+
+
+<li><strong>扩展期（18世纪后期~19世纪初）：</strong>康德（德国，《纯粹理性批判》——理性的批判与自由）、杰斐逊等美国开国元勋（将启蒙思想转化为美国的立国原则）。启蒙运动已超越欧洲向全球扩散。</li>
+
+
+
+</ul>
+
+
+
+<div class="sub-title">五、中西方科技交流关键节点</div>
+<ul class="content-list">
+
+<li><strong>四大发明的西传：</strong>①造纸术（经阿拉伯人在8世纪传入中东和欧洲，12世纪建起第一座欧洲造纸作坊）；②印刷术（约13世纪传入欧洲，促进了文艺复兴的知识传播）；③指南针（约12~13世纪经阿拉伯传入欧洲，大航海的必要条件）；④火药（约13世纪蒙古西侵时带到欧洲，改变了欧洲中世纪末期的战争形态）。</li>
+
+
+
+
+<li><strong>明清时期西学东渐：</strong>明末清初（16~17世纪），利玛窦等耶稣会传教士带来了西方的数学（欧几里得《几何原本》译介）、天文历法（对中国传统历法进行重大修正）和地理学（《坤舆万国全图》）。徐光启成为吸收西学的先驱（与利玛窦合作翻译《几何原本》前六卷）。</li>
+
+
+
+
+<li><strong>19世纪末~20世纪初的西学东渐第二次高潮：</strong>洋务运动自身带来的科技东渐（兵器、铁路、矿冶、电报等）；严复翻译的《天演论》（进化论进入中国）；大批留学生赴欧美日学习现代科学技术。</li>
+
+
+
+</ul>
+
+
+
+<div class="sub-title">六、三次科技革命对比</div>
+<table class="compare-table">
+
+<tr><th>方面</th><th>第一次科技革命（工业革命）</th><th>第二次科技革命</th><th>第三次科技革命</th></tr>
+
+
+<tr><td><strong>时间</strong></td><td>18世纪60年代~19世纪40年代</td><td>19世纪70年代~20世纪初</td><td>20世纪四五十年代至今</td></tr>
+
+
+<tr><td><strong>首发国/核心国</strong></td><td>英国</td><td>美国、德国</td><td>美国（并向全球扩散）</td></tr>
+
+
+<tr><td><strong>主要理论发现</strong></td><td>牛顿力学（为蒸汽机和水力机械奠定理论基础）</td><td>电磁学（法拉第电磁感应1831）；热力学和内燃机构想</td><td>相对论和量子论；分子生物学</td></tr>
+
+
+<tr><td><strong>核心技术</strong></td><td>蒸汽机改良和推广（瓦特）</td><td>电力广泛应用；内燃机制造（汽车、飞机）</td><td>原子能；电子计算机；空间技术</td></tr>
+
+
+<tr><td><strong>时代特征</strong></td><td>"蒸汽时代"</td><td>"电气时代"</td><td>"信息时代"</td></tr>
+
+
+<tr><td><strong>新工作/生产形式</strong></td><td>工厂制度形成；棉纺织业和交通运输革命</td><td>流水线生产（福特制）；垄断组织</td><td>自动化和信息化生产；全球供应链</td></tr>
+
+
+<tr><td><strong>社会影响</strong></td><td>城市化开始；工人运动出现</td><td>垄断资本主义和帝国主义阶段</td><td>都市化和全球化</td></tr>
+
+</table>
+
+
+</div>
+</details>
+
+</div>
+
+
+<!-- ================================================================ -->
+<!-- 补充内容 Part 4 -->
+<!-- ================================================================ -->
+<!-- ============================================================ -->
+<!--  体系化梳理：中国封建社会各专题   -->
+<!-- ============================================================ -->
+
+<div class="unit-block">
+<details>
+<summary>专题补充：中国古代到近现代过渡的核心逻辑（强化版）</summary>
+<div class="unit-content">
+
+<div class="sub-title">一、封建社会的内在矛盾与发展规律</div>
+<p style="color:var(--text-secondary);margin-bottom:16px;">
+对于合格考来说，不仅要记住知识点，还要理解历史发展的内在逻辑。中国封建社会经历了"确立—巩固—鼎盛—衰落"四个阶段。
+</p>
+
+
+
+<ul class="content-list">
+
+<li><strong>确立期（战国到秦汉）：</strong>从封建制度的萌芽到确立。商鞅变法从制度上确认了地主土地所有制，秦统一后建立了中央集权的封建国家制度。西汉在此基础上完善（推恩令等巩固措施），从而确立了统一的、中央集权的封建大国框架。这一时期的特征是<strong>创新制度、扫清遗弊</strong>。</li>
+
+
+
+
+<li><strong>巩固和发展期（三国两晋南北朝至隋唐）：</strong>经历分裂后隋重新统一、唐将大一统推向高峰。三省六部制和科举制使封建官僚体系成熟，封建经济和封建文化也进入了黄金时期。这一时期的特征是<strong>各民族交融、制度完善、国力上升</strong>。</li>
+
+
+
+
+<li><strong>巅峰期（宋元）：</strong>经济上完成了经济重心南移，货币经济飞跃发展（交子的出现），商业和城市繁荣达到前所未见的高度。政治上中央集权进一步增强。这是封建社会<strong>经济发展的高峰期</strong>。</li>
+
+
+
+
+<li><strong>衰落期（明清）：</strong>专制集权达到必须的极点（废丞相设内阁和军机处）。中后期出现了资本主义萌芽但长期被压制，闭关锁国导致落后于世界潮流。传统小农经济走到尽头但无法突破封建框架。这一时期的特征是<strong>外部世界巨变而内部停滞</strong>。</li>
+
+
+
+</ul>
+
+
+
+<div class="sub-title">二、中国近代转型没有走上资本主义道路的原因</div>
+<ul class="content-list">
+
+<li><strong>内部原因：</strong>①自然经济根深蒂固，对商品经济有强大的抵抗力；②封建政府"重农抑商"和"闭关锁国"政策，使资本主义无法获得充分发展条件；③资本原始积累不足。</li>
+
+
+
+
+<li><strong>外部原因：</strong>帝国主义利用不平等条约控制和掠夺中国，绝不希望中国真正独立富强——他们需要的是一个受他们支配的、贫穷的市场。真正自主的资本主义发展之路被强大外敌封死。</li>
+
+
+
+
+<li><strong>阶级原因：</strong>民族资产阶级天生软弱妥协——他同时受到外国资本和本国封建势力的双重压迫，力量弱小，不敢也不能提出彻底的反帝反封建纲领。</li>
+
+
+
+
+<li><strong>历史进程的选择：</strong>在资本主义无法实现的困局中，社会主义方案打开了新路。先实现新民主主义革命（民族独立和解放），然后在社会主义制度下实现工业化——这就是中国的历史选择。历史的必然性与现实可能性相结合的结果。</li>
+
+
+
+</ul>
+
+
+
+<div class="sub-title">三、中国从封建社会向近代转变的几个重要节点</div>
+<ul class="content-list">
+
+<li><strong>1840~1842年鸦片战争</strong>——外力强行打开了中国的大门。中国社会开始由完全的封建社会沦为半殖民地半封建社会。中国革命的基本问题开始是反对外来帝国主义和本国封建主义的双重任务。</li>
+
+
+
+
+<li><strong>1895年甲午战争</strong>——标志性的转折：过去主要是商品倾销，此后帝国主义在华大量投资开矿设厂，由商品输出转向资本输出。中国经济的半殖民地化进一步加深。同时也彻底惊醒了国人——"救亡"成为此后数十年的主题。</li>
+
+
+
+
+<li><strong>1919年五四运动</strong>——民主革命由资产阶级领导的旧民主主义阶段转向无产阶级领导的新民主主义阶段。中国社会的根本矛盾未变（仍然是帝国主义和封建主义的压迫），但革命有了新的领导力量和新的前途。</li>
+
+
+
+
+<li><strong>1949年新中国成立</strong>——政治上的解放：推翻了三大敌人的统治。此后1950~1952年土地改革摧毁了封建经济根基。1953~1956年社会主义改造后，中国社会脱离了半殖民地半封建的轨道，进入社会主义社会。</li>
+
+
+
+</ul>
+
+
+
+<div class="sub-title">四、各阶段的核心要记住的一句话提炼</div>
+<ul class="content-list">
+
+<li><strong>西周："封邦建国，以藩屏周"</strong></li>
+
+
+
+
+<li><strong>秦朝："废分封、立郡县、强中央"</strong></li>
+
+
+
+
+<li><strong>西汉："经略边疆、开拓丝路"</strong></li>
+
+
+
+
+<li><strong>汉武帝："罢黜百家，独尊儒术；推恩令；盐铁官营"</strong></li>
+
+
+
+
+<li><strong>隋唐："统一→大运河→三省六部→科举→贞观至开元盛世→安史由盛转衰"</strong></li>
+
+
+
+
+<li><strong>北宋："重文轻武→强干弱枝→三冗→变法失败→经济文化繁荣"</strong></li>
+
+
+
+
+<li><strong>元朝："行省制度、宣政院掌西藏、澎湖巡检司辖台湾"</strong></li>
+
+
+
+
+<li><strong>明朝："废丞相，设内阁，权分六部；郑和扬威；闭关初现"</strong></li>
+
+
+
+
+<li><strong>清朝中期："康乾盛世、军机处、闭关锁国"</strong></li>
+
+
+
+
+<li><strong>晚清："挨打→自强（洋务）→维新（戊戌）→革命（辛亥）→继续挨打（辛丑）→再度革命"</strong></li>
+
+
+
+
+<li><strong>新民主主义革命阶段："五四工人阶级登台→国共合作北伐→四一二变为内战→农村包围城市→抗战全民族→内战国民党败"</strong></li>
+
+
+
+
+<li><strong>新中国："站起来（1949）→富起来、强起来（1978改革开放开新元）"</strong></li>
+
+
+
+</ul>
+
+
+
+
+</div>
+</details>
+
+</div>
+
+
+</body>
+</html>
+
+<!-- ================================================================ -->
+<!--                                                                  -->
+<!-- ================================================================ -->
+
